@@ -1,0 +1,948 @@
+{
+  "version": "2026-10-09",
+  "review": {
+    "method": "逐張目視核對原始卡面（非 OCR 規則匯入）",
+    "date": "2026-10-09",
+    "scope": "45 張事件之區域、分數、攻防需求，24 張技術卡名稱；重複手法保留張數。特殊卡效果未核對。",
+    "contact_sheets": "qa/rules_20261009"
+  },
+  "root_policy": "one_missing_defense_per_root_game1_only",
+  "technical": {
+    "defense_001": {
+      "label": "權限控管",
+      "kind": "defense",
+      "source_sha256": "d631dbc0984872c7678f6a9e1b4512b88b09c33a2fdd344bf6eef13af2baa09f",
+      "source_media": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf#page=14",
+      "previous_source_sha256": "d9ef8251c86b0729d27f1f71cc5f5d6a50a73fdce5501b24b9fb46e87e1cea75"
+    },
+    "defense_002": {
+      "label": "網路監控",
+      "kind": "defense",
+      "source_sha256": "e74abc03e88c66bd5591975344696c638dc5771c613e0972b7b10d8fad2e0117",
+      "source_media": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf#page=13",
+      "previous_source_sha256": "36c77a437d035bec1ca77fa3aaadae0dab6136412c6fd34e2e2511e36d05e75e"
+    },
+    "defense_003": {
+      "label": "網段隔離",
+      "kind": "defense",
+      "source_sha256": "26747a987805bc2edc3e3ec69b701ffe9a2994e2422cc3b1dcb72b707d6e6789",
+      "source_media": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf#page=11",
+      "previous_source_sha256": "ffa527de24b0f5c09e07ede153835d684b9d6a9b7f6fbe92072f384c37bc5840"
+    },
+    "defense_004": {
+      "label": "資料加密",
+      "kind": "defense",
+      "source_sha256": "b2adb19408ec9a7415c1de82ace73e7f0e17bff67ddb5bd2114ced3492350b34",
+      "source_media": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf#page=10",
+      "previous_source_sha256": "8b046d1196b4efdbfc302d2177e7723dff7cb6be3be5430ea2f815c408058cb1"
+    },
+    "defense_005": {
+      "label": "備份復原",
+      "kind": "defense",
+      "source_sha256": "2e9a862c544ff6a1ea09e054b26560870cec9ac0cd254ca7a3562c15f8186687",
+      "source_media": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf#page=9",
+      "previous_source_sha256": "26578a02b185149331c4736b5c3ce54b46c2c51cb192ffe66818a066cf65f89a"
+    },
+    "defense_006": {
+      "label": "特權管理",
+      "kind": "defense",
+      "source_sha256": "9cd956a0dc3e1618af90a20f498bc077497d7496b9f19146fd7808b755c4ef39",
+      "source_media": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf#page=8",
+      "previous_source_sha256": "8354f5804b5c40b26a47181c6dee0e70d96dc08c28f84ccca7f5cb5a90c0688e"
+    },
+    "defense_007": {
+      "label": "威脅偵測",
+      "kind": "defense",
+      "source_sha256": "2fdf85ebb1cbe16000ec8b8697042435970f8d1895dee464243a4f02ca1c12d1",
+      "source_media": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf#page=7",
+      "previous_source_sha256": "416eefe97e5eca24c67f49e9b3f2c593edd0ce7fbaa9ed29ab2fe842aa73e9ca"
+    },
+    "defense_008": {
+      "label": "防火牆",
+      "kind": "defense",
+      "source_sha256": "b4d83e5c9bfb54365b5a03d4839b48b98f79ebff8b1ff1e2b354a1cff8dabeba",
+      "source_media": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf#page=6",
+      "previous_source_sha256": "eb9251ce63fbb2495c6225048a42aeb927fccf732423d34732a2db7aee93c835"
+    },
+    "defense_009": {
+      "label": "身分驗證",
+      "kind": "defense",
+      "source_sha256": "863935f27b7641cd81768ebdb5ccf76a2f1cc22b4acb7fcd964f07873773d446",
+      "source_media": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf#page=5",
+      "previous_source_sha256": "03f73a10ef9456291a0bd6745d3c4c65ed97f5f02e782307d89bd05d46133b6b"
+    },
+    "defense_010": {
+      "label": "系統更新",
+      "kind": "defense",
+      "source_sha256": "3fc345229be42047189c69f6483e10409140832cd6e33d877c6928d15349de33",
+      "source_media": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf#page=4",
+      "previous_source_sha256": "8d2f04cffc489a686b9ce57a100b20abbc34d77ca810499019a68f7e239422c6"
+    },
+    "defense_011": {
+      "label": "Token保護",
+      "kind": "defense",
+      "source_sha256": "a1338aeab5b4b8f2f38db44640c081cff02f00259a35e97969767cb23e50a814",
+      "source_media": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf#page=3",
+      "previous_source_sha256": "bf0342db14ab684f986399a6285acc370b5e03eb535b3490e3d9fb7dad25c889"
+    },
+    "defense_012": {
+      "label": "EDR防護",
+      "kind": "defense",
+      "source_sha256": "ce9742be26c0426674800f3b32257e4f3072d56549f9f430ebd91825e047145e",
+      "source_media": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf#page=2",
+      "previous_source_sha256": "cd91b003e449fc9bd475e8d8165dcffcec0122582495508b4766e48fc53dc4c5"
+    },
+    "attack_001": {
+      "label": "未授權存取",
+      "kind": "attack",
+      "source_sha256": "1e0463c887dda050351d7103125d5a6b7f857283aca7063d1ca570beae555892",
+      "source_media": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf#page=3",
+      "previous_source_sha256": "4b5ba620641aa21fd1a38fee1ae294d7d2f5f78bccf4a7c3829ae0fbe1268d0c"
+    },
+    "attack_002": {
+      "label": "DDoS攻擊",
+      "kind": "attack",
+      "source_sha256": "472aefcdbdef6a86267a35472bba410538cfbca0a5ce678d03bfe3c94b2024c3",
+      "source_media": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf#page=2",
+      "previous_source_sha256": "3188f89522a946912e2ed7c2bbee01826371864fdb3d85c78d4a90fa1eddc113"
+    },
+    "attack_003": {
+      "label": "橫向移動",
+      "kind": "attack",
+      "source_sha256": "616be1799f7ba3731e2a1d769e7181d907560cb867441c2c294875a0b9ece213",
+      "source_media": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf#page=13",
+      "previous_source_sha256": "591eb3609d355ccde5f7dc443a403da526e204b572295302cf1147ced90279b6"
+    },
+    "attack_004": {
+      "label": "憑證攻擊",
+      "kind": "attack",
+      "source_sha256": "edc340ec390bc29b3f1e57242925ac74ee4a7487f62de895075db168072c3296",
+      "source_media": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf#page=12",
+      "previous_source_sha256": "0b59f7196a0e8d84a87994ec9035af6ae0317b3805ada99e5032ccbe60091256"
+    },
+    "attack_005": {
+      "label": "網頁攻擊",
+      "kind": "attack",
+      "source_sha256": "451535787e22974ad410b5c40cde24603520affb88e0f950367ad8ca24450fc6",
+      "source_media": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf#page=11",
+      "previous_source_sha256": "cfa5ff43d284c543dd34d9cffa068168592449950eab19ce5939ff11ac5a0299"
+    },
+    "attack_006": {
+      "label": "漏洞利用",
+      "kind": "attack",
+      "source_sha256": "c8bbc258cf117627e185b5c308e181ded85acf4a7389c444f47d3e1113b2b71a",
+      "source_media": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf#page=10",
+      "previous_source_sha256": "d60ab19e42e015b9b8200a45625278671a7f2765a8d1baf1fc59dbe5ad998f4e"
+    },
+    "attack_007": {
+      "label": "資料外洩",
+      "kind": "attack",
+      "source_sha256": "9e9f9d2042ae4670f348b5de892f08d97185485e976d545d73528d7ddedbdfcb",
+      "source_media": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf#page=9",
+      "previous_source_sha256": "4fc058ea2933598ba59136e1c96421a19d72758ddcc836ffe2088c529c6f0695"
+    },
+    "attack_008": {
+      "label": "惡意程式",
+      "kind": "attack",
+      "source_sha256": "846cf9a157feb982efc8ed510ae3b0a45551adce2dc3ca0ae0072ec3f4f50cdb",
+      "source_media": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf#page=8",
+      "previous_source_sha256": "8363f795ff5c80c73b318c41781c127cdf0a7625bfb2537c8e05575713614e94"
+    },
+    "attack_009": {
+      "label": "帳號劫持",
+      "kind": "attack",
+      "source_sha256": "094329033cde8152e4f4a26c835915244d9914af3ffc26f0db0d05b765733650",
+      "source_media": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf#page=7",
+      "previous_source_sha256": "5e0d843e523380761f08432a3a1394aac597d4fdb56cbd106a9c47becc080b5c"
+    },
+    "attack_010": {
+      "label": "勒索軟體",
+      "kind": "attack",
+      "source_sha256": "746e04d3883ea8796303d2c83f615d5c09f850460650b7f19c413a4d882ce950",
+      "source_media": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf#page=6",
+      "previous_source_sha256": "248aa971dda26d473c2733d540643302975f7dc6e0ece3dc7f9d0319edfaa47c"
+    },
+    "attack_011": {
+      "label": "社交工程",
+      "kind": "attack",
+      "source_sha256": "a05086c1fc5837313ddd00e2015c6f456aebce2a5ac17e7118f14bfb63da8646",
+      "source_media": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf#page=5",
+      "previous_source_sha256": "32af1b10e9dd3958148cc698c29fe0db8b8c50199b213bee5d3c04ffee14adef"
+    },
+    "attack_012": {
+      "label": "供應鏈攻擊",
+      "kind": "attack",
+      "source_sha256": "333c32b08c4b3dc1c360db85fd0674bc866b8da73cda88506e3fdbd673b7cce5",
+      "source_media": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf#page=4",
+      "previous_source_sha256": "6c4c8f2976ae341d693ec6f1196d75ef44c24fca5ab693c9584c1e8046f8cad5"
+    }
+  },
+  "events": {
+    "event_001": {
+      "label": "Uber 內部系統遭入侵事件（2022）",
+      "region": "user",
+      "score": 4,
+      "attack": [
+        "attack_011",
+        "attack_011",
+        "attack_004",
+        "attack_003"
+      ],
+      "defense": [
+        "defense_009",
+        "defense_009",
+        "defense_012",
+        "defense_006"
+      ],
+      "source_sha256": "83bb3bfbd9d65b39ec89cdc235f1f6d7bedefb26e941656d5c62d5b75942a0f3",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=2",
+      "previous_source_sha256": "6d1e7b01590cb7d010a675633d9df1c74b489926e2c93750241ab6dd78191b1d"
+    },
+    "event_002": {
+      "label": "Stuxnet 離心機破壞與針對性攻擊事件（2010）",
+      "region": "device",
+      "score": 4,
+      "attack": [
+        "attack_012",
+        "attack_006",
+        "attack_003",
+        "attack_008"
+      ],
+      "defense": [
+        "defense_001",
+        "defense_010",
+        "defense_003",
+        "defense_012"
+      ],
+      "source_sha256": "96744f5a6e849c6100172f024346c004ee4bdca8cd445594a874ade72dd7f265",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=3",
+      "previous_source_sha256": "c1494096ad20d7b8750abd220cc82f01a22706c061137d861149be288a2f5a0d"
+    },
+    "event_003": {
+      "label": "Equifax 大規模機敏資料外洩事件（2017）",
+      "region": "data",
+      "score": 4,
+      "attack": [
+        "attack_006",
+        "attack_007",
+        "attack_004",
+        "attack_003"
+      ],
+      "defense": [
+        "defense_010",
+        "defense_007",
+        "defense_004",
+        "defense_001"
+      ],
+      "source_sha256": "e60686a98e2ce888401fff720a4c3dace6b8c69e14ca46b7f6a2fd1dc6a28397",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=4",
+      "previous_source_sha256": "a0ab6f1123f5301a8b569a165674aaad39f27e3eee192f67783e0a4a82c6f4af"
+    },
+    "event_004": {
+      "label": "Log4Shell 零日漏洞廣泛攻擊事件（2021）",
+      "region": "app",
+      "score": 4,
+      "attack": [
+        "attack_012",
+        "attack_006",
+        "attack_008",
+        "attack_003"
+      ],
+      "defense": [
+        "defense_001",
+        "defense_008",
+        "defense_010",
+        "defense_007"
+      ],
+      "source_sha256": "1ef21460b59f8a3fb1c3e769887482070599ab1f16099c26d0242c47948ea37b",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=5",
+      "previous_source_sha256": "926f818b9b4a4a4bcefca72d706a53c5adb2bc6fb87e9e6b1bd60278cf2019e9"
+    },
+    "event_005": {
+      "label": "Dyn DNS 大規模 DDoS 攻擊事件（2016）",
+      "region": "network",
+      "score": 4,
+      "attack": [
+        "attack_002",
+        "attack_002",
+        "attack_008",
+        "attack_001"
+      ],
+      "defense": [
+        "defense_008",
+        "defense_005",
+        "defense_001",
+        "defense_002"
+      ],
+      "source_sha256": "7529a92d56be9f6064046e2ed184ae34be7cf9a18f28d35c009de3e460bd12bf",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=6",
+      "previous_source_sha256": "bbeff1a89a9d799ee6df601bb67acdc5e280381fa9643529b45ad2afad384bd6"
+    },
+    "event_006": {
+      "label": "LINE 帳號遭駭，影響台灣政軍人士案（2021）",
+      "region": "user",
+      "score": 3,
+      "attack": [
+        "attack_009",
+        "attack_007",
+        "attack_004"
+      ],
+      "defense": [
+        "defense_009",
+        "defense_011",
+        "defense_002"
+      ],
+      "source_sha256": "fdccd84bc4f1a0725af2d0fed9a959ca0a53aaa71098cf7492e5a85532e549e1",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=7",
+      "previous_source_sha256": "06b4798fd2cc3f217f8e298b04b0e9c4bb5f64c92ad00c3a4816ee80ded46db8"
+    },
+    "event_007": {
+      "label": "Mustang Panda 魚叉式釣魚（2022–2023）",
+      "region": "user",
+      "score": 3,
+      "attack": [
+        "attack_011",
+        "attack_007",
+        "attack_008"
+      ],
+      "defense": [
+        "defense_008",
+        "defense_002",
+        "defense_012"
+      ],
+      "source_sha256": "0a306eee87c79fa3ed74a1fb5fe1e19fc0ba41bff952d6e67f3612879669e45d",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=8",
+      "previous_source_sha256": "a35b8f93b8c2c7d4c0e39216c2b276a188cfabf458f681c7f00f7ccc7d466c9f"
+    },
+    "event_008": {
+      "label": "NotPetya 毀滅性勒索與資料抹除攻擊（2017）",
+      "region": "app",
+      "score": 3,
+      "attack": [
+        "attack_012",
+        "attack_006",
+        "attack_010"
+      ],
+      "defense": [
+        "defense_010",
+        "defense_003",
+        "defense_005"
+      ],
+      "source_sha256": "e8bc255950ca4d2000474088a915e4e69f7602f22278fa401010095a685f1b52",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=9",
+      "previous_source_sha256": "64480ed7577b778fbac0c6e20959a514565a1191b3bbb4bd5919f71564dbe096"
+    },
+    "event_009": {
+      "label": "微軟 Exchange Server 零日漏洞攻擊（2021）",
+      "region": "app",
+      "score": 3,
+      "attack": [
+        "attack_006",
+        "attack_008",
+        "attack_007"
+      ],
+      "defense": [
+        "defense_007",
+        "defense_012",
+        "defense_001"
+      ],
+      "source_sha256": "e471c235fd4df20799ead5362f238fd9712990974df64cc066fee8799aebc2ab",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=10",
+      "previous_source_sha256": "3ba8f0245ff8334e70b52211ad66be1c49adbcbd2f16b7230e2bec1b0058164d"
+    },
+    "event_010": {
+      "label": "HTTP/2 Rapid Reset DDoS 攻擊事件（2023）",
+      "region": "network",
+      "score": 3,
+      "attack": [
+        "attack_002",
+        "attack_005",
+        "attack_001"
+      ],
+      "defense": [
+        "defense_008",
+        "defense_002",
+        "defense_008"
+      ],
+      "source_sha256": "9f4f147461701a0da5734e31b734102109551f56176a8871849b30f4880b70d3",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=12",
+      "previous_source_sha256": "5929537dba70daf05b336f7d3047c59d46d2cc71b611f4b33cfe7dd3fe1e8761"
+    },
+    "event_011": {
+      "label": "裴洛西訪台期間 DDoS 與看板竄改（2022）",
+      "region": "network",
+      "score": 3,
+      "attack": [
+        "attack_002",
+        "attack_006",
+        "attack_005"
+      ],
+      "defense": [
+        "defense_008",
+        "defense_001",
+        "defense_007"
+      ],
+      "source_sha256": "5f73d9e27ab0129f073d5cbac6e5a248a579a9a8916e7117834052b3ecf45103",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=13",
+      "previous_source_sha256": "858b930d3412e3e00f3a54aaf021ac8127e1132901438d81a7bf646ba51eb82c"
+    },
+    "event_012": {
+      "label": "烏克蘭 Viasat 衛星網路癱瘓事件（2022）",
+      "region": "device",
+      "score": 3,
+      "attack": [
+        "attack_003",
+        "attack_001",
+        "attack_008"
+      ],
+      "defense": [
+        "defense_008",
+        "defense_010",
+        "defense_001"
+      ],
+      "source_sha256": "167c56631b0a27e3b262b8a8101dcfbbde37e7fe0e64ab2e89d8ce9bb22f196b",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=14",
+      "previous_source_sha256": "91077783293f183bd498a5ba9f185408ab8f4817ec8a3afc3899ee0a25b1e160"
+    },
+    "event_013": {
+      "label": "TRITON/TRISIS 工業控制系統攻擊事件（2017）",
+      "region": "device",
+      "score": 3,
+      "attack": [
+        "attack_008",
+        "attack_006",
+        "attack_001"
+      ],
+      "defense": [
+        "defense_001",
+        "defense_010",
+        "defense_003"
+      ],
+      "source_sha256": "d1ef0007884c13d7563f8c0840bc4d0aa85d8a7569f8ccb3188763a781a1a1bd",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=15",
+      "previous_source_sha256": "5e1d320bd04197da97f3ce315734b2499530d900100176257446a25ddcc8da5d"
+    },
+    "event_014": {
+      "label": "Colonial Pipeline 輸油管線勒索軟體事件（2021）",
+      "region": "data",
+      "score": 3,
+      "attack": [
+        "attack_004",
+        "attack_003",
+        "attack_010"
+      ],
+      "defense": [
+        "defense_009",
+        "defense_002",
+        "defense_003"
+      ],
+      "source_sha256": "da4bde15f92abefb66b933035b6cd0b9ba2a69d660fefebc98009a8466820967",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=16",
+      "previous_source_sha256": "209f49cc3c4da30122e84141fe423f964cf51c6faed60a6e4fdc21ef87c56107"
+    },
+    "event_015": {
+      "label": "MOVEit Transfer 大規模資料外洩事件（2023）",
+      "region": "data",
+      "score": 3,
+      "attack": [
+        "attack_005",
+        "attack_008",
+        "attack_007"
+      ],
+      "defense": [
+        "defense_010",
+        "defense_008",
+        "defense_004"
+      ],
+      "source_sha256": "11e2833f0b4a722ad48bfa7f64bcccf41559b28bed2a7015b928be6dacbdae5b",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=17",
+      "previous_source_sha256": "bdeed6efedcefd69016216a1a0b97d2cc1b9bb2632b7394143ef939802f76f09"
+    },
+    "event_016": {
+      "label": "Reddit 員工遭釣魚攻擊（2023）",
+      "region": "user",
+      "score": 2,
+      "attack": [
+        "attack_011",
+        "attack_004"
+      ],
+      "defense": [
+        "defense_002",
+        "defense_009"
+      ],
+      "source_sha256": "fa968004f1051e4b44aebd02d0926e9da162ed044b2958bb7dced5d9becf8bf8",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=18",
+      "previous_source_sha256": "eefcafe4f94c1203aff2beca374ec9ddac03461c37c5e5b7ae776bca1350bb1e"
+    },
+    "event_017": {
+      "label": "SEC 官方 X 帳號遭 SIM Swap 攻擊（2024）",
+      "region": "user",
+      "score": 2,
+      "attack": [
+        "attack_011",
+        "attack_005"
+      ],
+      "defense": [
+        "defense_009",
+        "defense_011"
+      ],
+      "source_sha256": "10693a5e1dde380e7809f2351c4a91385cf65ed791421eba2f466d26619144b0",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=19",
+      "previous_source_sha256": "3991c7a615d3bddd8c83fa252f007c4efdab0585b10a9e53102505d06200e4d2"
+    },
+    "event_018": {
+      "label": "Caesars Entertainment 社交工程資料外洩（2023）",
+      "region": "user",
+      "score": 2,
+      "attack": [
+        "attack_011",
+        "attack_009"
+      ],
+      "defense": [
+        "defense_009",
+        "defense_006"
+      ],
+      "source_sha256": "d1f90d5a9526e9ef43ab367d7caff06c07094e7fda8784dde6c75654efaa7d1c",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=20",
+      "previous_source_sha256": "19a27fb43d7e052858da37689c62009632ecd96d3801166932a2126ad231acd5"
+    },
+    "event_019": {
+      "label": "Flax Typhoon 寄生離地滲透（2021–2023）",
+      "region": "app",
+      "score": 2,
+      "attack": [
+        "attack_008",
+        "attack_008"
+      ],
+      "defense": [
+        "defense_007",
+        "defense_012"
+      ],
+      "source_sha256": "b599c8332b92d543ea22c796caefae8923b0f578f6114e06bf22914234b01a61",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=21",
+      "previous_source_sha256": "2db98df7062b1c5313cd9c2af8961ebf5579c529398d0cd994890f663eea0aaa"
+    },
+    "event_020": {
+      "label": "Okta 客服系統遭未授權存取（2023）",
+      "region": "app",
+      "score": 2,
+      "attack": [
+        "attack_004",
+        "attack_009"
+      ],
+      "defense": [
+        "defense_011",
+        "defense_002"
+      ],
+      "source_sha256": "5660b94f5e3eea3f711310d91aa27a0d002f7abb471eef990495cd586bf0f446",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=22",
+      "previous_source_sha256": "7997a1717346b213a772984b3d96c1ccb7c44e2b43fb621789c1eaf5d935a61d"
+    },
+    "event_021": {
+      "label": "Slack GitHub 程式碼儲存庫遭存取（2022）",
+      "region": "app",
+      "score": 2,
+      "attack": [
+        "attack_004",
+        "attack_001"
+      ],
+      "defense": [
+        "defense_011",
+        "defense_007"
+      ],
+      "source_sha256": "008ef1bd7b7addb1d16ad1c21af349d8165f39ec44c2b855e62c2d0f7db2a3a8",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=23",
+      "previous_source_sha256": "add72d3475429db5e92fd310cc915947ae8ff3b6a644da58d81c1e1fad18af68"
+    },
+    "event_022": {
+      "label": "Microsoft 服務遭 Layer 7 DDoS 攻擊（2023）",
+      "region": "network",
+      "score": 2,
+      "attack": [
+        "attack_002",
+        "attack_002"
+      ],
+      "defense": [
+        "defense_002",
+        "defense_008"
+      ],
+      "source_sha256": "c08fda82196a9c1bd22a025450a6cdfccfde866f3cf78199ab47b849e08946e2",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=24",
+      "previous_source_sha256": "fc57441b0d6595ca14c5c8253d8375e3aad0493df3a5710400649fcfb1b6dd66"
+    },
+    "event_023": {
+      "label": "義大利外交部與機場網站遭 DDoS 攻擊（2024）",
+      "region": "network",
+      "score": 2,
+      "attack": [
+        "attack_002",
+        "attack_002"
+      ],
+      "defense": [
+        "defense_008",
+        "defense_005"
+      ],
+      "source_sha256": "be3eab4942110381305afd0b3f3acafd86743d5df593551f14b1c87fb2190da6",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=25",
+      "previous_source_sha256": "8e96c1b2ddb7234f8df8815bd67439e97c48015ae5481f67ce6d6f0017332587"
+    },
+    "event_024": {
+      "label": "賽普勒斯政府入口網站遭 DDoS 攻擊（2024）",
+      "region": "network",
+      "score": 2,
+      "attack": [
+        "attack_002",
+        "attack_005"
+      ],
+      "defense": [
+        "defense_008",
+        "defense_002"
+      ],
+      "source_sha256": "4abad614465ef8c36cfb179f43d96518c3e9ff0ea1b5ec2ae57b2afd2835d9e9",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=26",
+      "previous_source_sha256": "b26ca8db9a73623c2f7fec89601e98d505ccb97a927b22a77d656d66e123a4ef"
+    },
+    "event_025": {
+      "label": "BlackTech 供應鏈與路由器攻擊（2023）",
+      "region": "device",
+      "score": 2,
+      "attack": [
+        "attack_008",
+        "attack_012"
+      ],
+      "defense": [
+        "defense_001",
+        "defense_002"
+      ],
+      "source_sha256": "c28c1e35040be3cd2935dde22ede669cd84a678cd636c273ab90b2b792400d3e",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=27",
+      "previous_source_sha256": "cdb9c7ee301dcf73d84e4547fd82d3823a711ab96e3dc7a8750ceb6ae8926561"
+    },
+    "event_026": {
+      "label": "Flame 間諜惡意程式事件（2010）",
+      "region": "device",
+      "score": 2,
+      "attack": [
+        "attack_008",
+        "attack_007"
+      ],
+      "defense": [
+        "defense_012",
+        "defense_001"
+      ],
+      "source_sha256": "011849d796771c85649ee24746390aa18d6d2e952b7551fbb47e559fd6a35cb5",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=28",
+      "previous_source_sha256": "967398b94acc60b184b69dc498106e1d8f0f0f053455c7c48db43a7a4b5bf6f5"
+    },
+    "event_027": {
+      "label": "WD My Book Live NAS 遭遠端清除資料（2021）",
+      "region": "device",
+      "score": 2,
+      "attack": [
+        "attack_006",
+        "attack_003"
+      ],
+      "defense": [
+        "defense_010",
+        "defense_005"
+      ],
+      "source_sha256": "16b827f46425a20dad4a2604c1cb42133b8eed6efbe29e7de67b98c3c73e0089",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=29",
+      "previous_source_sha256": "3eec502b2f55af72c206e1bdd298b2111bbdbdf1d7662b2d807b679944e5fdf4"
+    },
+    "event_028": {
+      "label": "Amazon 員工聯絡資料外洩（2024）",
+      "region": "data",
+      "score": 2,
+      "attack": [
+        "attack_006",
+        "attack_007"
+      ],
+      "defense": [
+        "defense_004",
+        "defense_007"
+      ],
+      "source_sha256": "d7911e0758cde4f0dc1ae02869217d6f4465e6630ae89a029d5b1cb0161e0fae",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=30",
+      "previous_source_sha256": "c71d4f1407e41cc13c69f870a4ea47283b0db6df2ff5eff8b7fdff73c9db6486"
+    },
+    "event_029": {
+      "label": "IMF Email 帳號遭入侵（2024）",
+      "region": "data",
+      "score": 2,
+      "attack": [
+        "attack_004",
+        "attack_007"
+      ],
+      "defense": [
+        "defense_009",
+        "defense_011"
+      ],
+      "source_sha256": "65714c42f47f4b2c89ef8402f39de79c442117cf7d6c3aea493efe342e2bb77a",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=31",
+      "previous_source_sha256": "7af5eddf544310f3f70f20456ccafeff6444870bd8f6e518c0c226108d061dc8"
+    },
+    "event_030": {
+      "label": "Booking.com 客戶資料遭未授權存取（2026）",
+      "region": "data",
+      "score": 2,
+      "attack": [
+        "attack_001",
+        "attack_007"
+      ],
+      "defense": [
+        "defense_001",
+        "defense_007"
+      ],
+      "source_sha256": "d09004a14b753b23e4791a119535d4f5c7a8ad148b93b560385aec8ac4f3cfdd",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=32",
+      "previous_source_sha256": "a64ffeeba362cf1e1d88f4664a1fe9146ee7789664f1bb5a8bf95637fcef513a"
+    },
+    "event_031": {
+      "label": "Burger King 官方 Twitter 帳號遭駭（2013）",
+      "region": "user",
+      "score": 1,
+      "attack": [
+        "attack_009",
+        "attack_011"
+      ],
+      "defense": [
+        "defense_009",
+        "defense_002"
+      ],
+      "source_sha256": "e5df2f2ff9b3403b12de1d203c5517eff1d3a28839582f8ec134bff95da75b30",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=33",
+      "previous_source_sha256": "60c02145c0fd153d888580ccb405e2209fcea538ebb432d585f3af4c7ede2a38"
+    },
+    "event_032": {
+      "label": "British Army Twitter／YouTube 帳號遭入侵（2022）",
+      "region": "user",
+      "score": 1,
+      "attack": [
+        "attack_011",
+        "attack_005"
+      ],
+      "defense": [
+        "defense_009",
+        "defense_002"
+      ],
+      "source_sha256": "de153f0379b807c2813ccdff193975d3df5c3224afcdba37e2546be67626e73c",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=34",
+      "previous_source_sha256": "0b0e573043c577c0bb816b0ed9ee197285b67533fc70e247c2fb30f265b341d0"
+    },
+    "event_033": {
+      "label": "Elmo 官方 X 帳號遭駭（2025）",
+      "region": "user",
+      "score": 1,
+      "attack": [
+        "attack_009",
+        "attack_005"
+      ],
+      "defense": [
+        "defense_009",
+        "defense_002"
+      ],
+      "source_sha256": "e7e707b6a1e3bae42699f7b1dffab6d6965cf275f23bf7026d277678b1a9ee6b",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=35",
+      "previous_source_sha256": "1fb5a108443799204d179a673be7c26efd6896acc8adc7d1a69c2c449908308e"
+    },
+    "event_034": {
+      "label": "DOGE.gov 網站內容被外部修改（2025）",
+      "region": "app",
+      "score": 1,
+      "attack": [
+        "attack_001",
+        "attack_005"
+      ],
+      "defense": [
+        "defense_001",
+        "defense_007"
+      ],
+      "source_sha256": "a8aed0205ba483e9c0d211e6e6c97efebb88142a5d051618d815466d988c64bd",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=36",
+      "previous_source_sha256": "093676a41b39470e7565d7954ed954f23df622c78c46c2245e13dc8490799ed4"
+    },
+    "event_035": {
+      "label": "The Sun／Sunday Times 網站遭竄改（2014）",
+      "region": "app",
+      "score": 1,
+      "attack": [
+        "attack_005",
+        "attack_001"
+      ],
+      "defense": [
+        "defense_010",
+        "defense_007"
+      ],
+      "source_sha256": "06df09bc59d323bb9600f6c3a58cf2977dbdf650df0e97e0844ad83f3626a1e9",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=37",
+      "previous_source_sha256": "453aaa733a16cb0246d52546c42528bb74501ee4286755c70d02888c4b031195"
+    },
+    "event_036": {
+      "label": "Seiko USA 網站遭竄改（2026）",
+      "region": "app",
+      "score": 1,
+      "attack": [
+        "attack_005",
+        "attack_001"
+      ],
+      "defense": [
+        "defense_007",
+        "defense_005"
+      ],
+      "source_sha256": "3f7b560345cb14d1528f9bece16d2adbf7bbb21ec2d4b5417421ebf4368c38dc",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=38",
+      "previous_source_sha256": "be95d5f7dcacf1f993a9ba1e422d35a2d706ce1ffffc41b9f39a15a46b7064a1"
+    },
+    "event_037": {
+      "label": "Charles Schwab 官網與 App 遭 DDoS（2013）",
+      "region": "network",
+      "score": 1,
+      "attack": [
+        "attack_002",
+        "attack_002"
+      ],
+      "defense": [
+        "defense_002",
+        "defense_008"
+      ],
+      "source_sha256": "8a3ddecbd027f13a1f1593eb010b34cc076e927c733705cad4776384361727e8",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=39",
+      "previous_source_sha256": "76060be1ceb254b076fee538a32db5e973af32c971a847dc35e48a072ec3af02"
+    },
+    "event_038": {
+      "label": "Operation Muscular 資料攔截事件（2012）",
+      "region": "network",
+      "score": 1,
+      "attack": [
+        "attack_007",
+        "attack_001"
+      ],
+      "defense": [
+        "defense_004",
+        "defense_002"
+      ],
+      "source_sha256": "0b3eb305f5d31b022999a161913642c77baaca6e583d46f47d8458fcb2f8916a",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=40",
+      "previous_source_sha256": "aeeeadfb527c2a7a097be96c5e2048f1328542366229e798d27abd75facbc8da"
+    },
+    "event_039": {
+      "label": "歐洲議會網站遭 DDoS 攻擊（2022）",
+      "region": "network",
+      "score": 1,
+      "attack": [
+        "attack_002",
+        "attack_002"
+      ],
+      "defense": [
+        "defense_008",
+        "defense_002"
+      ],
+      "source_sha256": "cb5be7d31da72ff4be6e4f72516749381b59bde4db48459045dc7f1babe29b8a",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=47",
+      "previous_source_sha256": "216d659c83d861d8b3b42bab6d4d60eb0fe1f4352581909e0bc4e91ec9a6d2fa"
+    },
+    "event_040": {
+      "label": "PewDiePie 印表機事件（2018）",
+      "region": "device",
+      "score": 1,
+      "attack": [
+        "attack_001",
+        "attack_001"
+      ],
+      "defense": [
+        "defense_008",
+        "defense_001"
+      ],
+      "source_sha256": "5b9ccb87fb4b40b0ad0ce00c894f41c0a990f1b19418cc498967f91179a44c0f",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=46",
+      "previous_source_sha256": "667650d6a3181fc0241756207d5da24b72c95fa652e9c1d91f8edae61c367a11"
+    },
+    "event_041": {
+      "label": "Saudi Aramco／Shamoon 破壞性惡意程式事件（2012）",
+      "region": "device",
+      "score": 1,
+      "attack": [
+        "attack_010",
+        "attack_003"
+      ],
+      "defense": [
+        "defense_005",
+        "defense_012"
+      ],
+      "source_sha256": "32ed9817f39786980fc598bdf8f43758034ba93126e3d6922ce9e39c439edc41",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=45",
+      "previous_source_sha256": "6fda02b5cf20d9b24579dc1bc18c23f5192aeacf1264e2fa54723f799b65a945"
+    },
+    "event_042": {
+      "label": "Ring 家用攝影機帳號遭入侵事件（2019）",
+      "region": "device",
+      "score": 1,
+      "attack": [
+        "attack_004",
+        "attack_001"
+      ],
+      "defense": [
+        "defense_009",
+        "defense_002"
+      ],
+      "source_sha256": "632c6d93d6ea57874b391a6ed2b64936c7a7f7dd5bad12da217fa5866fb1ec3f",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=44",
+      "previous_source_sha256": "14975a49e8eb00a4734ed5b63f9a5026e458fc530b25887e1418d54d0765f78d"
+    },
+    "event_043": {
+      "label": "Cartier 有限客戶資料遭未授權存取（2025）",
+      "region": "data",
+      "score": 1,
+      "attack": [
+        "attack_001",
+        "attack_007"
+      ],
+      "defense": [
+        "defense_001",
+        "defense_007"
+      ],
+      "source_sha256": "b583b83127e4fd79022595d7d756d2179fedda4866c7c622ac12599988fbb20c",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=43",
+      "previous_source_sha256": "8ca2d8e7b751040379cc082904c68cbd3cfa551bbc3b8868df26d6fe6a1dc018"
+    },
+    "event_044": {
+      "label": "Aura 語音釣魚資料事件（2026）",
+      "region": "data",
+      "score": 1,
+      "attack": [
+        "attack_011",
+        "attack_009"
+      ],
+      "defense": [
+        "defense_009",
+        "defense_011"
+      ],
+      "source_sha256": "24919831a5cccf28a0449f39bdbae4a0d1945c5243784c0538bfad7558ca23e1",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=42",
+      "previous_source_sha256": "58e65db273377ee071d359955811ca32ddfe58630e163044eb726b3b6ecfdac3"
+    },
+    "event_045": {
+      "label": "Loblaw 有限客戶資料外洩（2026）",
+      "region": "data",
+      "score": 1,
+      "attack": [
+        "attack_001",
+        "attack_007"
+      ],
+      "defense": [
+        "defense_001",
+        "defense_007"
+      ],
+      "source_sha256": "ad74ca7a1b0814eedf2e3b2633123998a08198a03edb336d954dd9191d94cc9b",
+      "source_media": "source_archive/cards_20261014/事件卡_70x120mm.pdf#page=41",
+      "previous_source_sha256": "12117bd593c84716c27ff609147d87d34cdf4c7d27f27567d6428c3ad5a3d3cc"
+    }
+  },
+  "root_confirmation": "設計者於 2026-10-09 確認：Game 1 一張 ROOT 替代一張任意防守卡；Game 2 不混入技術卡牌堆，僅特殊卡提示使用（特殊效果尚未實作）。",
+  "artwork_review": {
+    "version": "2026-10-14-pdf",
+    "method": "Reviewed PDF renders and source-image similarity, stable IDs; gameplay requirements unchanged",
+    "mapping": "res://data/pdf_card_pages.json"
+  }
+}

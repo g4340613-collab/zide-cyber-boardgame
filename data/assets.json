@@ -1,0 +1,3618 @@
+{
+  "version": 2,
+  "artwork_version": "2026-10-14-pdf",
+  "physical_size_mm": [
+    70,
+    120
+  ],
+  "deck_multiplicities_confirmed": false,
+  "cards": [
+    {
+      "id": "event_001",
+      "kind": "event",
+      "label": "事件卡 01 · 名稱待核對",
+      "texture": "res://assets/cards/event_001.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "83bb3bfbd9d65b39ec89cdc235f1f6d7bedefb26e941656d5c62d5b75942a0f3",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "d977a07c570d54979e86447bec0fae28879bb5e5090f6c0ad24976404b7f5485",
+      "transparent_exterior_pixels": 2081,
+      "source_page": 2,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_001",
+        "kind": "event",
+        "label": "事件卡 01 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId4",
+        "media": "word/media/image1.png",
+        "document_order": 1,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "6d1e7b01590cb7d010a675633d9df1c74b489926e2c93750241ab6dd78191b1d",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_002",
+      "kind": "event",
+      "label": "事件卡 02 · 名稱待核對",
+      "texture": "res://assets/cards/event_002.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "96744f5a6e849c6100172f024346c004ee4bdca8cd445594a874ade72dd7f265",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "d1749640122ec2860f87f8cec85097df25eb3a10fd192f97469b8e61bce22ed9",
+      "transparent_exterior_pixels": 1465,
+      "source_page": 3,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_002",
+        "kind": "event",
+        "label": "事件卡 02 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId5",
+        "media": "word/media/image2.png",
+        "document_order": 2,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "c1494096ad20d7b8750abd220cc82f01a22706c061137d861149be288a2f5a0d",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_003",
+      "kind": "event",
+      "label": "事件卡 03 · 名稱待核對",
+      "texture": "res://assets/cards/event_003.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "e60686a98e2ce888401fff720a4c3dace6b8c69e14ca46b7f6a2fd1dc6a28397",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "b9ddb0df9250b9dffe1510f11f42f00b0c03331f7a6b9dee7fe70d7cbcf6abe6",
+      "transparent_exterior_pixels": 1817,
+      "source_page": 4,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_003",
+        "kind": "event",
+        "label": "事件卡 03 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId6",
+        "media": "word/media/image3.png",
+        "document_order": 3,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "a0ab6f1123f5301a8b569a165674aaad39f27e3eee192f67783e0a4a82c6f4af",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_004",
+      "kind": "event",
+      "label": "事件卡 04 · 名稱待核對",
+      "texture": "res://assets/cards/event_004.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "1ef21460b59f8a3fb1c3e769887482070599ab1f16099c26d0242c47948ea37b",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "3c53325eafcd6d576043895a2ad508cc65b6484860748970c927761cfd32b3be",
+      "transparent_exterior_pixels": 1176,
+      "source_page": 5,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_004",
+        "kind": "event",
+        "label": "事件卡 04 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId7",
+        "media": "word/media/image4.png",
+        "document_order": 4,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "926f818b9b4a4a4bcefca72d706a53c5adb2bc6fb87e9e6b1bd60278cf2019e9",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_005",
+      "kind": "event",
+      "label": "事件卡 05 · 名稱待核對",
+      "texture": "res://assets/cards/event_005.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "7529a92d56be9f6064046e2ed184ae34be7cf9a18f28d35c009de3e460bd12bf",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "6067d4a7b8da08b47168c9f4e15f58431f09747e6d4fecaa162da85fbddba489",
+      "transparent_exterior_pixels": 1265,
+      "source_page": 6,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_005",
+        "kind": "event",
+        "label": "事件卡 05 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId8",
+        "media": "word/media/image5.png",
+        "document_order": 5,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "bbeff1a89a9d799ee6df601bb67acdc5e280381fa9643529b45ad2afad384bd6",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_006",
+      "kind": "event",
+      "label": "事件卡 06 · 名稱待核對",
+      "texture": "res://assets/cards/event_006.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "fdccd84bc4f1a0725af2d0fed9a959ca0a53aaa71098cf7492e5a85532e549e1",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "2d17c85c63647e585fb023dfdc9bfa95a5d627de37c2177fd386e7179025d563",
+      "transparent_exterior_pixels": 1113,
+      "source_page": 7,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_006",
+        "kind": "event",
+        "label": "事件卡 06 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId9",
+        "media": "word/media/image6.png",
+        "document_order": 6,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "06b4798fd2cc3f217f8e298b04b0e9c4bb5f64c92ad00c3a4816ee80ded46db8",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_007",
+      "kind": "event",
+      "label": "事件卡 07 · 名稱待核對",
+      "texture": "res://assets/cards/event_007.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "0a306eee87c79fa3ed74a1fb5fe1e19fc0ba41bff952d6e67f3612879669e45d",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "09ec775b8a556e2a59af0bc60ab4bd96c895c35cc13c88f3e93b042c528aa69b",
+      "transparent_exterior_pixels": 1171,
+      "source_page": 8,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_007",
+        "kind": "event",
+        "label": "事件卡 07 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId10",
+        "media": "word/media/image7.png",
+        "document_order": 7,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "a35b8f93b8c2c7d4c0e39216c2b276a188cfabf458f681c7f00f7ccc7d466c9f",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_008",
+      "kind": "event",
+      "label": "事件卡 08 · 名稱待核對",
+      "texture": "res://assets/cards/event_008.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "e8bc255950ca4d2000474088a915e4e69f7602f22278fa401010095a685f1b52",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "6630827215c8cbfe058913dcee01d99561956d87284a50647dffa60cb27cfeed",
+      "transparent_exterior_pixels": 1049,
+      "source_page": 9,
+      "duplicate_source_pages": [
+        11
+      ],
+      "previous_source": {
+        "id": "event_008",
+        "kind": "event",
+        "label": "事件卡 08 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId11",
+        "media": "word/media/image8.png",
+        "document_order": 8,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "64480ed7577b778fbac0c6e20959a514565a1191b3bbb4bd5919f71564dbe096",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_009",
+      "kind": "event",
+      "label": "事件卡 09 · 名稱待核對",
+      "texture": "res://assets/cards/event_009.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "e471c235fd4df20799ead5362f238fd9712990974df64cc066fee8799aebc2ab",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "ccceefb56564569a18b356e141e59062d085b93f14a0e1bafe5c2b1e23f31e39",
+      "transparent_exterior_pixels": 1180,
+      "source_page": 10,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_009",
+        "kind": "event",
+        "label": "事件卡 09 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId12",
+        "media": "word/media/image9.png",
+        "document_order": 9,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "3ba8f0245ff8334e70b52211ad66be1c49adbcbd2f16b7230e2bec1b0058164d",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_010",
+      "kind": "event",
+      "label": "事件卡 10 · 名稱待核對",
+      "texture": "res://assets/cards/event_010.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "9f4f147461701a0da5734e31b734102109551f56176a8871849b30f4880b70d3",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "e7b388ab01e1316e7ffc18384683ed805dcb1b904c8fc167b72d9eac50179eb3",
+      "transparent_exterior_pixels": 1086,
+      "source_page": 12,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_010",
+        "kind": "event",
+        "label": "事件卡 10 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId13",
+        "media": "word/media/image10.png",
+        "document_order": 10,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "5929537dba70daf05b336f7d3047c59d46d2cc71b611f4b33cfe7dd3fe1e8761",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_011",
+      "kind": "event",
+      "label": "事件卡 11 · 名稱待核對",
+      "texture": "res://assets/cards/event_011.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "5f73d9e27ab0129f073d5cbac6e5a248a579a9a8916e7117834052b3ecf45103",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "deb632bfe91543479ff611d4483d4c79a9d067e380f0c7d6591eb2bf42071142",
+      "transparent_exterior_pixels": 1173,
+      "source_page": 13,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_011",
+        "kind": "event",
+        "label": "事件卡 11 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId14",
+        "media": "word/media/image11.png",
+        "document_order": 11,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "858b930d3412e3e00f3a54aaf021ac8127e1132901438d81a7bf646ba51eb82c",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_012",
+      "kind": "event",
+      "label": "事件卡 12 · 名稱待核對",
+      "texture": "res://assets/cards/event_012.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "167c56631b0a27e3b262b8a8101dcfbbde37e7fe0e64ab2e89d8ce9bb22f196b",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "0ca54443b00c36bdd085b0686fdb4ae393e1d35b726884da81bd83646f66f597",
+      "transparent_exterior_pixels": 1193,
+      "source_page": 14,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_012",
+        "kind": "event",
+        "label": "事件卡 12 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId15",
+        "media": "word/media/image12.png",
+        "document_order": 12,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "91077783293f183bd498a5ba9f185408ab8f4817ec8a3afc3899ee0a25b1e160",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_013",
+      "kind": "event",
+      "label": "事件卡 13 · 名稱待核對",
+      "texture": "res://assets/cards/event_013.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "d1ef0007884c13d7563f8c0840bc4d0aa85d8a7569f8ccb3188763a781a1a1bd",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "50c181bf24183cd92cf3e427095a05725324abd362f9f92b568c60d0738fd81a",
+      "transparent_exterior_pixels": 1192,
+      "source_page": 15,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_013",
+        "kind": "event",
+        "label": "事件卡 13 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId16",
+        "media": "word/media/image13.png",
+        "document_order": 13,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "5e1d320bd04197da97f3ce315734b2499530d900100176257446a25ddcc8da5d",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_014",
+      "kind": "event",
+      "label": "事件卡 14 · 名稱待核對",
+      "texture": "res://assets/cards/event_014.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "da4bde15f92abefb66b933035b6cd0b9ba2a69d660fefebc98009a8466820967",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "03a2590699b5032103b05e723552df92e91372f9acfa3ce7c2fd16646c49c040",
+      "transparent_exterior_pixels": 1159,
+      "source_page": 16,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_014",
+        "kind": "event",
+        "label": "事件卡 14 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId17",
+        "media": "word/media/image14.png",
+        "document_order": 14,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "209f49cc3c4da30122e84141fe423f964cf51c6faed60a6e4fdc21ef87c56107",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_015",
+      "kind": "event",
+      "label": "事件卡 15 · 名稱待核對",
+      "texture": "res://assets/cards/event_015.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "11e2833f0b4a722ad48bfa7f64bcccf41559b28bed2a7015b928be6dacbdae5b",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "d7476fd023df29d20db5b45db610cf65abfe599d9d291bcd9d8eb2c8ed9914f8",
+      "transparent_exterior_pixels": 1862,
+      "source_page": 17,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_015",
+        "kind": "event",
+        "label": "事件卡 15 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId18",
+        "media": "word/media/image15.png",
+        "document_order": 15,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "bdeed6efedcefd69016216a1a0b97d2cc1b9bb2632b7394143ef939802f76f09",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_016",
+      "kind": "event",
+      "label": "事件卡 16 · 名稱待核對",
+      "texture": "res://assets/cards/event_016.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "fa968004f1051e4b44aebd02d0926e9da162ed044b2958bb7dced5d9becf8bf8",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "61e7b1facf401c811b293207c6a9fa15e608e98e592f82dbe2617eff6da83495",
+      "transparent_exterior_pixels": 2014,
+      "source_page": 18,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_016",
+        "kind": "event",
+        "label": "事件卡 16 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId19",
+        "media": "word/media/image16.png",
+        "document_order": 16,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "eefcafe4f94c1203aff2beca374ec9ddac03461c37c5e5b7ae776bca1350bb1e",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_017",
+      "kind": "event",
+      "label": "事件卡 17 · 名稱待核對",
+      "texture": "res://assets/cards/event_017.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "10693a5e1dde380e7809f2351c4a91385cf65ed791421eba2f466d26619144b0",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "5d4560964203213b2b1cefee27ea61996288602f6555ca8bbbaf009471304106",
+      "transparent_exterior_pixels": 1019,
+      "source_page": 19,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_017",
+        "kind": "event",
+        "label": "事件卡 17 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId20",
+        "media": "word/media/image17.png",
+        "document_order": 17,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "3991c7a615d3bddd8c83fa252f007c4efdab0585b10a9e53102505d06200e4d2",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_018",
+      "kind": "event",
+      "label": "事件卡 18 · 名稱待核對",
+      "texture": "res://assets/cards/event_018.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "d1f90d5a9526e9ef43ab367d7caff06c07094e7fda8784dde6c75654efaa7d1c",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "9369504c4c9e4264784d3b5738c184befd5875afef760450d3b53d51c2b5ceea",
+      "transparent_exterior_pixels": 1205,
+      "source_page": 20,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_018",
+        "kind": "event",
+        "label": "事件卡 18 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId21",
+        "media": "word/media/image18.png",
+        "document_order": 18,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "19a27fb43d7e052858da37689c62009632ecd96d3801166932a2126ad231acd5",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_019",
+      "kind": "event",
+      "label": "事件卡 19 · 名稱待核對",
+      "texture": "res://assets/cards/event_019.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "b599c8332b92d543ea22c796caefae8923b0f578f6114e06bf22914234b01a61",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "daad1fb28975da7ff0e738c2ff591fb721e07e2c1a2e37bd31f9d78b67f80f71",
+      "transparent_exterior_pixels": 1114,
+      "source_page": 21,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_019",
+        "kind": "event",
+        "label": "事件卡 19 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId22",
+        "media": "word/media/image19.png",
+        "document_order": 19,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "2db98df7062b1c5313cd9c2af8961ebf5579c529398d0cd994890f663eea0aaa",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_020",
+      "kind": "event",
+      "label": "事件卡 20 · 名稱待核對",
+      "texture": "res://assets/cards/event_020.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "5660b94f5e3eea3f711310d91aa27a0d002f7abb471eef990495cd586bf0f446",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "4eca3afe7d416defd118cc6a11f68420595b330422af5babd991a16a044ec812",
+      "transparent_exterior_pixels": 1171,
+      "source_page": 22,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_020",
+        "kind": "event",
+        "label": "事件卡 20 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId23",
+        "media": "word/media/image20.png",
+        "document_order": 20,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "7997a1717346b213a772984b3d96c1ccb7c44e2b43fb621789c1eaf5d935a61d",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_021",
+      "kind": "event",
+      "label": "事件卡 21 · 名稱待核對",
+      "texture": "res://assets/cards/event_021.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "008ef1bd7b7addb1d16ad1c21af349d8165f39ec44c2b855e62c2d0f7db2a3a8",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "f8af4bc2fc3b199f62676141c9c64d9d9ef93469ce0bbe06686e3c9b02754c3a",
+      "transparent_exterior_pixels": 1130,
+      "source_page": 23,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_021",
+        "kind": "event",
+        "label": "事件卡 21 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId24",
+        "media": "word/media/image21.png",
+        "document_order": 21,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "add72d3475429db5e92fd310cc915947ae8ff3b6a644da58d81c1e1fad18af68",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_022",
+      "kind": "event",
+      "label": "事件卡 22 · 名稱待核對",
+      "texture": "res://assets/cards/event_022.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "c08fda82196a9c1bd22a025450a6cdfccfde866f3cf78199ab47b849e08946e2",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "f6fd7771a44dee6ffacb395df63bdb3875b05905d837aea4ddb10438ecd84d7d",
+      "transparent_exterior_pixels": 1135,
+      "source_page": 24,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_022",
+        "kind": "event",
+        "label": "事件卡 22 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId25",
+        "media": "word/media/image22.png",
+        "document_order": 22,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "fc57441b0d6595ca14c5c8253d8375e3aad0493df3a5710400649fcfb1b6dd66",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_023",
+      "kind": "event",
+      "label": "事件卡 23 · 名稱待核對",
+      "texture": "res://assets/cards/event_023.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "be3eab4942110381305afd0b3f3acafd86743d5df593551f14b1c87fb2190da6",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "9c2dab869840360300957e4c86564f7c5405e4f4e5c3520103f82f27cb11a79f",
+      "transparent_exterior_pixels": 1146,
+      "source_page": 25,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_023",
+        "kind": "event",
+        "label": "事件卡 23 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId26",
+        "media": "word/media/image23.png",
+        "document_order": 23,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "8e96c1b2ddb7234f8df8815bd67439e97c48015ae5481f67ce6d6f0017332587",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_024",
+      "kind": "event",
+      "label": "事件卡 24 · 名稱待核對",
+      "texture": "res://assets/cards/event_024.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "4abad614465ef8c36cfb179f43d96518c3e9ff0ea1b5ec2ae57b2afd2835d9e9",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "e49a58e5ce47a189ae1ce7e9b2483dec064e22c77ba8506c2c15f1fac9539c27",
+      "transparent_exterior_pixels": 1154,
+      "source_page": 26,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_024",
+        "kind": "event",
+        "label": "事件卡 24 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId27",
+        "media": "word/media/image24.png",
+        "document_order": 24,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "b26ca8db9a73623c2f7fec89601e98d505ccb97a927b22a77d656d66e123a4ef",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_025",
+      "kind": "event",
+      "label": "事件卡 25 · 名稱待核對",
+      "texture": "res://assets/cards/event_025.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "c28c1e35040be3cd2935dde22ede669cd84a678cd636c273ab90b2b792400d3e",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "f43059dd61c5df3926b8f02e1ccab9b6de0a799c74ffdf08bd8ef15028e31891",
+      "transparent_exterior_pixels": 1128,
+      "source_page": 27,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_025",
+        "kind": "event",
+        "label": "事件卡 25 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId28",
+        "media": "word/media/image25.png",
+        "document_order": 25,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "cdb9c7ee301dcf73d84e4547fd82d3823a711ab96e3dc7a8750ceb6ae8926561",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_026",
+      "kind": "event",
+      "label": "事件卡 26 · 名稱待核對",
+      "texture": "res://assets/cards/event_026.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "011849d796771c85649ee24746390aa18d6d2e952b7551fbb47e559fd6a35cb5",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "2c249dc68ccd41abf3ff5b1501f6909e4feb9ec13a5941cf5ce2c7bb3283cc9f",
+      "transparent_exterior_pixels": 1093,
+      "source_page": 28,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_026",
+        "kind": "event",
+        "label": "事件卡 26 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId29",
+        "media": "word/media/image26.png",
+        "document_order": 26,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "967398b94acc60b184b69dc498106e1d8f0f0f053455c7c48db43a7a4b5bf6f5",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_027",
+      "kind": "event",
+      "label": "事件卡 27 · 名稱待核對",
+      "texture": "res://assets/cards/event_027.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "16b827f46425a20dad4a2604c1cb42133b8eed6efbe29e7de67b98c3c73e0089",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "b72b7c8c3cf44f2c0c3621f6b5c99a8a7be5afdaf19419bfae234dbf32a047ff",
+      "transparent_exterior_pixels": 1168,
+      "source_page": 29,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_027",
+        "kind": "event",
+        "label": "事件卡 27 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId30",
+        "media": "word/media/image27.png",
+        "document_order": 27,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "3eec502b2f55af72c206e1bdd298b2111bbdbdf1d7662b2d807b679944e5fdf4",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_028",
+      "kind": "event",
+      "label": "事件卡 28 · 名稱待核對",
+      "texture": "res://assets/cards/event_028.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "d7911e0758cde4f0dc1ae02869217d6f4465e6630ae89a029d5b1cb0161e0fae",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "79c34d77f2216f8a00f025158880073954d10ac56db46e1333a54d7b86a9f9ff",
+      "transparent_exterior_pixels": 1328,
+      "source_page": 30,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_028",
+        "kind": "event",
+        "label": "事件卡 28 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId31",
+        "media": "word/media/image28.png",
+        "document_order": 28,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "c71d4f1407e41cc13c69f870a4ea47283b0db6df2ff5eff8b7fdff73c9db6486",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_029",
+      "kind": "event",
+      "label": "事件卡 29 · 名稱待核對",
+      "texture": "res://assets/cards/event_029.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "65714c42f47f4b2c89ef8402f39de79c442117cf7d6c3aea493efe342e2bb77a",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "6292f86f0f5a87fc5eb0df96cbcf6d169164c7e1a8d60ceded05b4a3fa21c7b6",
+      "transparent_exterior_pixels": 1164,
+      "source_page": 31,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_029",
+        "kind": "event",
+        "label": "事件卡 29 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId32",
+        "media": "word/media/image29.png",
+        "document_order": 29,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "7af5eddf544310f3f70f20456ccafeff6444870bd8f6e518c0c226108d061dc8",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_030",
+      "kind": "event",
+      "label": "事件卡 30 · 名稱待核對",
+      "texture": "res://assets/cards/event_030.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "d09004a14b753b23e4791a119535d4f5c7a8ad148b93b560385aec8ac4f3cfdd",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "80c39ec6499bd7f901c310d1df3b070e9246ffc59da9c87cef34c26ca8e6998b",
+      "transparent_exterior_pixels": 1245,
+      "source_page": 32,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_030",
+        "kind": "event",
+        "label": "事件卡 30 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId33",
+        "media": "word/media/image30.png",
+        "document_order": 30,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "a64ffeeba362cf1e1d88f4664a1fe9146ee7789664f1bb5a8bf95637fcef513a",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_031",
+      "kind": "event",
+      "label": "事件卡 31 · 名稱待核對",
+      "texture": "res://assets/cards/event_031.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "e5df2f2ff9b3403b12de1d203c5517eff1d3a28839582f8ec134bff95da75b30",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "ae06398e6b77292c119d68aca63fa3d30fc34202779e7e730eabb309f5b4f910",
+      "transparent_exterior_pixels": 1160,
+      "source_page": 33,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_031",
+        "kind": "event",
+        "label": "事件卡 31 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId34",
+        "media": "word/media/image31.png",
+        "document_order": 31,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "60c02145c0fd153d888580ccb405e2209fcea538ebb432d585f3af4c7ede2a38",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_032",
+      "kind": "event",
+      "label": "事件卡 32 · 名稱待核對",
+      "texture": "res://assets/cards/event_032.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "de153f0379b807c2813ccdff193975d3df5c3224afcdba37e2546be67626e73c",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "9106f45c0a0a597852e1a1df8499665a203e85e81eceb730ec7bd06dce848cbd",
+      "transparent_exterior_pixels": 1262,
+      "source_page": 34,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_032",
+        "kind": "event",
+        "label": "事件卡 32 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId35",
+        "media": "word/media/image32.png",
+        "document_order": 32,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "0b0e573043c577c0bb816b0ed9ee197285b67533fc70e247c2fb30f265b341d0",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_033",
+      "kind": "event",
+      "label": "事件卡 33 · 名稱待核對",
+      "texture": "res://assets/cards/event_033.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "e7e707b6a1e3bae42699f7b1dffab6d6965cf275f23bf7026d277678b1a9ee6b",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "aeb20cc5a4ee6c3bb5679ea2a6a5300abe8fc94d809511e1e66df63f9870c04c",
+      "transparent_exterior_pixels": 2129,
+      "source_page": 35,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_033",
+        "kind": "event",
+        "label": "事件卡 33 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId36",
+        "media": "word/media/image33.png",
+        "document_order": 33,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "1fb5a108443799204d179a673be7c26efd6896acc8adc7d1a69c2c449908308e",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_034",
+      "kind": "event",
+      "label": "事件卡 34 · 名稱待核對",
+      "texture": "res://assets/cards/event_034.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "a8aed0205ba483e9c0d211e6e6c97efebb88142a5d051618d815466d988c64bd",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "2504498b50a12b4bc59172c028903c73a18e4cec48ab6cf30e231a04d657da9b",
+      "transparent_exterior_pixels": 1873,
+      "source_page": 36,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_034",
+        "kind": "event",
+        "label": "事件卡 34 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId37",
+        "media": "word/media/image34.png",
+        "document_order": 34,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "093676a41b39470e7565d7954ed954f23df622c78c46c2245e13dc8490799ed4",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_035",
+      "kind": "event",
+      "label": "事件卡 35 · 名稱待核對",
+      "texture": "res://assets/cards/event_035.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "06df09bc59d323bb9600f6c3a58cf2977dbdf650df0e97e0844ad83f3626a1e9",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "5297faad80ba0a5b1cb748bb79e6eccddb54e36f8674435617eaf740430edda3",
+      "transparent_exterior_pixels": 1185,
+      "source_page": 37,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_035",
+        "kind": "event",
+        "label": "事件卡 35 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId38",
+        "media": "word/media/image35.png",
+        "document_order": 35,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "453aaa733a16cb0246d52546c42528bb74501ee4286755c70d02888c4b031195",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_036",
+      "kind": "event",
+      "label": "事件卡 36 · 名稱待核對",
+      "texture": "res://assets/cards/event_036.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "3f7b560345cb14d1528f9bece16d2adbf7bbb21ec2d4b5417421ebf4368c38dc",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "4801ad64b467f6b7f86d1259dbb287eada62df98609c1d0ee96ecd51c3a2ba72",
+      "transparent_exterior_pixels": 1188,
+      "source_page": 38,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_036",
+        "kind": "event",
+        "label": "事件卡 36 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId39",
+        "media": "word/media/image36.png",
+        "document_order": 36,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "be95d5f7dcacf1f993a9ba1e422d35a2d706ce1ffffc41b9f39a15a46b7064a1",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_037",
+      "kind": "event",
+      "label": "事件卡 37 · 名稱待核對",
+      "texture": "res://assets/cards/event_037.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "8a3ddecbd027f13a1f1593eb010b34cc076e927c733705cad4776384361727e8",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "2654f7afc081580a35d7ad4bae71a075100ed14a6f144dc172e8128450435eff",
+      "transparent_exterior_pixels": 2155,
+      "source_page": 39,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_037",
+        "kind": "event",
+        "label": "事件卡 37 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId40",
+        "media": "word/media/image37.png",
+        "document_order": 37,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "76060be1ceb254b076fee538a32db5e973af32c971a847dc35e48a072ec3af02",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_038",
+      "kind": "event",
+      "label": "事件卡 38 · 名稱待核對",
+      "texture": "res://assets/cards/event_038.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "0b3eb305f5d31b022999a161913642c77baaca6e583d46f47d8458fcb2f8916a",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "facf4c45b9672d0187912c568c7ea612c494a4faca933b12ee8b357926d592d7",
+      "transparent_exterior_pixels": 1243,
+      "source_page": 40,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_038",
+        "kind": "event",
+        "label": "事件卡 38 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId41",
+        "media": "word/media/image38.png",
+        "document_order": 38,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "aeeeadfb527c2a7a097be96c5e2048f1328542366229e798d27abd75facbc8da",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_045",
+      "kind": "event",
+      "label": "事件卡 45 · 名稱待核對",
+      "texture": "res://assets/cards/event_045.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "ad74ca7a1b0814eedf2e3b2633123998a08198a03edb336d954dd9191d94cc9b",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "7665a8893abd5ffb9f805cb4bc903d8d7af814dc54d7dfe8403e63ebc92240ba",
+      "transparent_exterior_pixels": 1366,
+      "source_page": 41,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_045",
+        "kind": "event",
+        "label": "事件卡 45 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId48",
+        "media": "word/media/image45.png",
+        "document_order": 45,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "12117bd593c84716c27ff609147d87d34cdf4c7d27f27567d6428c3ad5a3d3cc",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_044",
+      "kind": "event",
+      "label": "事件卡 44 · 名稱待核對",
+      "texture": "res://assets/cards/event_044.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "24919831a5cccf28a0449f39bdbae4a0d1945c5243784c0538bfad7558ca23e1",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "88c1a7090ba5546eaedbcde2560faf8437a657bd7b93da7b79bf46dbf18f89ae",
+      "transparent_exterior_pixels": 1251,
+      "source_page": 42,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_044",
+        "kind": "event",
+        "label": "事件卡 44 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId47",
+        "media": "word/media/image44.png",
+        "document_order": 44,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "58e65db273377ee071d359955811ca32ddfe58630e163044eb726b3b6ecfdac3",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_043",
+      "kind": "event",
+      "label": "事件卡 43 · 名稱待核對",
+      "texture": "res://assets/cards/event_043.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "b583b83127e4fd79022595d7d756d2179fedda4866c7c622ac12599988fbb20c",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "e301dae2b65fef7a96a164e6dab321d6eb5269552b297b4314974f0092aee236",
+      "transparent_exterior_pixels": 1094,
+      "source_page": 43,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_043",
+        "kind": "event",
+        "label": "事件卡 43 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId46",
+        "media": "word/media/image43.png",
+        "document_order": 43,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "8ca2d8e7b751040379cc082904c68cbd3cfa551bbc3b8868df26d6fe6a1dc018",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_042",
+      "kind": "event",
+      "label": "事件卡 42 · 名稱待核對",
+      "texture": "res://assets/cards/event_042.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "632c6d93d6ea57874b391a6ed2b64936c7a7f7dd5bad12da217fa5866fb1ec3f",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "412b84d0ce1cdb3518e858f7837eb80f5bb44a19c1b6777448a951c75cc9ec41",
+      "transparent_exterior_pixels": 2138,
+      "source_page": 44,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_042",
+        "kind": "event",
+        "label": "事件卡 42 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId45",
+        "media": "word/media/image42.png",
+        "document_order": 42,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "14975a49e8eb00a4734ed5b63f9a5026e458fc530b25887e1418d54d0765f78d",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_041",
+      "kind": "event",
+      "label": "事件卡 41 · 名稱待核對",
+      "texture": "res://assets/cards/event_041.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "32ed9817f39786980fc598bdf8f43758034ba93126e3d6922ce9e39c439edc41",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "746641104ec6afd7a83b381180855c07c0b04ee49351a9d9e63282441a053c5e",
+      "transparent_exterior_pixels": 1248,
+      "source_page": 45,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_041",
+        "kind": "event",
+        "label": "事件卡 41 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId44",
+        "media": "word/media/image41.png",
+        "document_order": 41,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "6fda02b5cf20d9b24579dc1bc18c23f5192aeacf1264e2fa54723f799b65a945",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_040",
+      "kind": "event",
+      "label": "事件卡 40 · 名稱待核對",
+      "texture": "res://assets/cards/event_040.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "5b9ccb87fb4b40b0ad0ce00c894f41c0a990f1b19418cc498967f91179a44c0f",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "e9ea7acb40496a99b863559ab177f108e85c8d2c94264e9d2c9643a5bf2b8090",
+      "transparent_exterior_pixels": 1184,
+      "source_page": 46,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_040",
+        "kind": "event",
+        "label": "事件卡 40 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId43",
+        "media": "word/media/image40.png",
+        "document_order": 40,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "667650d6a3181fc0241756207d5da24b72c95fa652e9c1d91f8edae61c367a11",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "event_039",
+      "kind": "event",
+      "label": "事件卡 39 · 名稱待核對",
+      "texture": "res://assets/cards/event_039.webp",
+      "source_document": "事件卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "cb5be7d31da72ff4be6e4f72516749381b59bde4db48459045dc7f1babe29b8a",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "render_sha256": "c8cba0f7fc972b22b0ff2d1ee0069ab70dc722b909c0ce6ec3c88205a8b1315e",
+      "transparent_exterior_pixels": 1116,
+      "source_page": 47,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "event_039",
+        "kind": "event",
+        "label": "事件卡 39 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/事件卡/事件卡（全部）.docx",
+        "relationship": "rId42",
+        "media": "word/media/image39.png",
+        "document_order": 39,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "216d659c83d861d8b3b42bab6d4d60eb0fe1f4352581909e0bc4e91ec9a6d2fa",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "attack_002",
+      "kind": "attack",
+      "label": "攻擊卡 02 · 名稱待核對",
+      "texture": "res://assets/cards/attack_002.webp",
+      "source_document": "技術卡_攻擊_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "472aefcdbdef6a86267a35472bba410538cfbca0a5ce678d03bfe3c94b2024c3",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf",
+      "source_pdf_sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "render_sha256": "5169307c83220321c43f05897018d8640a2a845470499777e945f7933304b52c",
+      "transparent_exterior_pixels": 1987,
+      "source_page": 2,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "attack_002",
+        "kind": "attack",
+        "label": "攻擊卡 02 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（攻擊）.docx",
+        "relationship": "rId5",
+        "media": "word/media/image2.jpg",
+        "document_order": 2,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "3188f89522a946912e2ed7c2bbee01826371864fdb3d85c78d4a90fa1eddc113",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "attack_001",
+      "kind": "attack",
+      "label": "攻擊卡 01 · 名稱待核對",
+      "texture": "res://assets/cards/attack_001.webp",
+      "source_document": "技術卡_攻擊_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "1e0463c887dda050351d7103125d5a6b7f857283aca7063d1ca570beae555892",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf",
+      "source_pdf_sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "render_sha256": "cf1227a4695e656e2b8470e345f0c2f96b16f70cc6ded0c5cd0c85a28026edeb",
+      "transparent_exterior_pixels": 3218,
+      "source_page": 3,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "attack_001",
+        "kind": "attack",
+        "label": "攻擊卡 01 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（攻擊）.docx",
+        "relationship": "rId4",
+        "media": "word/media/image1.jpg",
+        "document_order": 1,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "4b5ba620641aa21fd1a38fee1ae294d7d2f5f78bccf4a7c3829ae0fbe1268d0c",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "attack_012",
+      "kind": "attack",
+      "label": "攻擊卡 12 · 名稱待核對",
+      "texture": "res://assets/cards/attack_012.webp",
+      "source_document": "技術卡_攻擊_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "333c32b08c4b3dc1c360db85fd0674bc866b8da73cda88506e3fdbd673b7cce5",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf",
+      "source_pdf_sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "render_sha256": "4b774896799fe02e39e0809efdca02f90e17c01ce6565c51c71bd05788f51240",
+      "transparent_exterior_pixels": 6602,
+      "source_page": 4,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "attack_012",
+        "kind": "attack",
+        "label": "攻擊卡 12 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（攻擊）.docx",
+        "relationship": "rId15",
+        "media": "word/media/image12.jpg",
+        "document_order": 12,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "6c4c8f2976ae341d693ec6f1196d75ef44c24fca5ab693c9584c1e8046f8cad5",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "attack_011",
+      "kind": "attack",
+      "label": "攻擊卡 11 · 名稱待核對",
+      "texture": "res://assets/cards/attack_011.webp",
+      "source_document": "技術卡_攻擊_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "a05086c1fc5837313ddd00e2015c6f456aebce2a5ac17e7118f14bfb63da8646",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf",
+      "source_pdf_sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "render_sha256": "f431292dacfc5e36f478f963b6fdf924cba63796d58dd2f89060e6266cde82c4",
+      "transparent_exterior_pixels": 2820,
+      "source_page": 5,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "attack_011",
+        "kind": "attack",
+        "label": "攻擊卡 11 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（攻擊）.docx",
+        "relationship": "rId14",
+        "media": "word/media/image11.jpg",
+        "document_order": 11,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "32af1b10e9dd3958148cc698c29fe0db8b8c50199b213bee5d3c04ffee14adef",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "attack_010",
+      "kind": "attack",
+      "label": "攻擊卡 10 · 名稱待核對",
+      "texture": "res://assets/cards/attack_010.webp",
+      "source_document": "技術卡_攻擊_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "746e04d3883ea8796303d2c83f615d5c09f850460650b7f19c413a4d882ce950",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf",
+      "source_pdf_sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "render_sha256": "3d8721837c5a3a1c9378eb67781e7cdd66ed2b2e0e0e679e7585d4df64f96e84",
+      "transparent_exterior_pixels": 5935,
+      "source_page": 6,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "attack_010",
+        "kind": "attack",
+        "label": "攻擊卡 10 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（攻擊）.docx",
+        "relationship": "rId13",
+        "media": "word/media/image10.jpg",
+        "document_order": 10,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "248aa971dda26d473c2733d540643302975f7dc6e0ece3dc7f9d0319edfaa47c",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "attack_009",
+      "kind": "attack",
+      "label": "攻擊卡 09 · 名稱待核對",
+      "texture": "res://assets/cards/attack_009.webp",
+      "source_document": "技術卡_攻擊_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "094329033cde8152e4f4a26c835915244d9914af3ffc26f0db0d05b765733650",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf",
+      "source_pdf_sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "render_sha256": "471bb6558bb1c9df35dea0556997173e3e0773efa904897da8333c150455ccb8",
+      "transparent_exterior_pixels": 5707,
+      "source_page": 7,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "attack_009",
+        "kind": "attack",
+        "label": "攻擊卡 09 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（攻擊）.docx",
+        "relationship": "rId12",
+        "media": "word/media/image9.jpg",
+        "document_order": 9,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "5e0d843e523380761f08432a3a1394aac597d4fdb56cbd106a9c47becc080b5c",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "attack_008",
+      "kind": "attack",
+      "label": "攻擊卡 08 · 名稱待核對",
+      "texture": "res://assets/cards/attack_008.webp",
+      "source_document": "技術卡_攻擊_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "846cf9a157feb982efc8ed510ae3b0a45551adce2dc3ca0ae0072ec3f4f50cdb",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf",
+      "source_pdf_sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "render_sha256": "5be4d5c5cdb48b7ad5c4824d6ef1aa1d01188e75faf3b6715a3d53e66b8ef577",
+      "transparent_exterior_pixels": 5211,
+      "source_page": 8,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "attack_008",
+        "kind": "attack",
+        "label": "攻擊卡 08 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（攻擊）.docx",
+        "relationship": "rId11",
+        "media": "word/media/image8.jpg",
+        "document_order": 8,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "8363f795ff5c80c73b318c41781c127cdf0a7625bfb2537c8e05575713614e94",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "attack_007",
+      "kind": "attack",
+      "label": "攻擊卡 07 · 名稱待核對",
+      "texture": "res://assets/cards/attack_007.webp",
+      "source_document": "技術卡_攻擊_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "9e9f9d2042ae4670f348b5de892f08d97185485e976d545d73528d7ddedbdfcb",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf",
+      "source_pdf_sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "render_sha256": "bebac6f6b72fbd1f2cfa7fc7f21136b4ec94fc12b3eb4b9c21a5b4dc4496a79b",
+      "transparent_exterior_pixels": 2580,
+      "source_page": 9,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "attack_007",
+        "kind": "attack",
+        "label": "攻擊卡 07 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（攻擊）.docx",
+        "relationship": "rId10",
+        "media": "word/media/image7.jpg",
+        "document_order": 7,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "4fc058ea2933598ba59136e1c96421a19d72758ddcc836ffe2088c529c6f0695",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "attack_006",
+      "kind": "attack",
+      "label": "攻擊卡 06 · 名稱待核對",
+      "texture": "res://assets/cards/attack_006.webp",
+      "source_document": "技術卡_攻擊_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "c8bbc258cf117627e185b5c308e181ded85acf4a7389c444f47d3e1113b2b71a",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf",
+      "source_pdf_sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "render_sha256": "9fc3a998a06d86b161be0038e1a408754655fdd5b398152dfe50042bf953574a",
+      "transparent_exterior_pixels": 3376,
+      "source_page": 10,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "attack_006",
+        "kind": "attack",
+        "label": "攻擊卡 06 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（攻擊）.docx",
+        "relationship": "rId9",
+        "media": "word/media/image6.jpg",
+        "document_order": 6,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "d60ab19e42e015b9b8200a45625278671a7f2765a8d1baf1fc59dbe5ad998f4e",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "attack_005",
+      "kind": "attack",
+      "label": "攻擊卡 05 · 名稱待核對",
+      "texture": "res://assets/cards/attack_005.webp",
+      "source_document": "技術卡_攻擊_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "451535787e22974ad410b5c40cde24603520affb88e0f950367ad8ca24450fc6",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf",
+      "source_pdf_sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "render_sha256": "b8bdd3ee603cdf2e0891c67d8403533411953056bd75a110d4be5de6876604ec",
+      "transparent_exterior_pixels": 6274,
+      "source_page": 11,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "attack_005",
+        "kind": "attack",
+        "label": "攻擊卡 05 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（攻擊）.docx",
+        "relationship": "rId8",
+        "media": "word/media/image5.jpg",
+        "document_order": 5,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "cfa5ff43d284c543dd34d9cffa068168592449950eab19ce5939ff11ac5a0299",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "attack_004",
+      "kind": "attack",
+      "label": "攻擊卡 04 · 名稱待核對",
+      "texture": "res://assets/cards/attack_004.webp",
+      "source_document": "技術卡_攻擊_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "edc340ec390bc29b3f1e57242925ac74ee4a7487f62de895075db168072c3296",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf",
+      "source_pdf_sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "render_sha256": "045caeb1ccca73a5bb0d4878ade1dea37727cce2d7c21ae7992cfdb7b22ba64d",
+      "transparent_exterior_pixels": 2849,
+      "source_page": 12,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "attack_004",
+        "kind": "attack",
+        "label": "攻擊卡 04 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（攻擊）.docx",
+        "relationship": "rId7",
+        "media": "word/media/image4.jpg",
+        "document_order": 4,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "0b59f7196a0e8d84a87994ec9035af6ae0317b3805ada99e5032ccbe60091256",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "attack_003",
+      "kind": "attack",
+      "label": "攻擊卡 03 · 名稱待核對",
+      "texture": "res://assets/cards/attack_003.webp",
+      "source_document": "技術卡_攻擊_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "616be1799f7ba3731e2a1d769e7181d907560cb867441c2c294875a0b9ece213",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf",
+      "source_pdf_sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "render_sha256": "e790bd2909b1ac4f75c5e2b1b8822a0fe31e000a684226e8d6d1abe65b2b9089",
+      "transparent_exterior_pixels": 3176,
+      "source_page": 13,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "attack_003",
+        "kind": "attack",
+        "label": "攻擊卡 03 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（攻擊）.docx",
+        "relationship": "rId6",
+        "media": "word/media/image3.jpg",
+        "document_order": 3,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "591eb3609d355ccde5f7dc443a403da526e204b572295302cf1147ced90279b6",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "defense_012",
+      "kind": "defense",
+      "label": "防守卡 12 · 名稱待核對",
+      "texture": "res://assets/cards/defense_012.webp",
+      "source_document": "技術卡_防守_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "ce9742be26c0426674800f3b32257e4f3072d56549f9f430ebd91825e047145e",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf",
+      "source_pdf_sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "render_sha256": "ec0467ec0da086dc4e5c4f1ff92dc5e7522842e22c49cadca973efe1dee934df",
+      "transparent_exterior_pixels": 1911,
+      "source_page": 2,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "defense_012",
+        "kind": "defense",
+        "label": "防守卡 12 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（防守）.docx",
+        "relationship": "rId15",
+        "media": "word/media/image12.jpg",
+        "document_order": 12,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "cd91b003e449fc9bd475e8d8165dcffcec0122582495508b4766e48fc53dc4c5",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "defense_011",
+      "kind": "defense",
+      "label": "防守卡 11 · 名稱待核對",
+      "texture": "res://assets/cards/defense_011.webp",
+      "source_document": "技術卡_防守_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "a1338aeab5b4b8f2f38db44640c081cff02f00259a35e97969767cb23e50a814",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf",
+      "source_pdf_sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "render_sha256": "83e003fa4df77ec345aeaf62405e666d6e12614a02d20da441c2b8d538d9b297",
+      "transparent_exterior_pixels": 3467,
+      "source_page": 3,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "defense_011",
+        "kind": "defense",
+        "label": "防守卡 11 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（防守）.docx",
+        "relationship": "rId14",
+        "media": "word/media/image11.jpg",
+        "document_order": 11,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "bf0342db14ab684f986399a6285acc370b5e03eb535b3490e3d9fb7dad25c889",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "defense_010",
+      "kind": "defense",
+      "label": "防守卡 10 · 名稱待核對",
+      "texture": "res://assets/cards/defense_010.webp",
+      "source_document": "技術卡_防守_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "3fc345229be42047189c69f6483e10409140832cd6e33d877c6928d15349de33",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf",
+      "source_pdf_sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "render_sha256": "40400cfe7712967236cb80a97ad7df166748e950b3b7c61b22f6aceec937a16c",
+      "transparent_exterior_pixels": 2882,
+      "source_page": 4,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "defense_010",
+        "kind": "defense",
+        "label": "防守卡 10 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（防守）.docx",
+        "relationship": "rId13",
+        "media": "word/media/image10.jpg",
+        "document_order": 10,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "8d2f04cffc489a686b9ce57a100b20abbc34d77ca810499019a68f7e239422c6",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "defense_009",
+      "kind": "defense",
+      "label": "防守卡 09 · 名稱待核對",
+      "texture": "res://assets/cards/defense_009.webp",
+      "source_document": "技術卡_防守_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "863935f27b7641cd81768ebdb5ccf76a2f1cc22b4acb7fcd964f07873773d446",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf",
+      "source_pdf_sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "render_sha256": "1310387653abcc9d5e16c643f973d8059c2fe8422766fcea29ff99a71f4fad23",
+      "transparent_exterior_pixels": 1745,
+      "source_page": 5,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "defense_009",
+        "kind": "defense",
+        "label": "防守卡 09 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（防守）.docx",
+        "relationship": "rId12",
+        "media": "word/media/image9.jpg",
+        "document_order": 9,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "03f73a10ef9456291a0bd6745d3c4c65ed97f5f02e782307d89bd05d46133b6b",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "defense_008",
+      "kind": "defense",
+      "label": "防守卡 08 · 名稱待核對",
+      "texture": "res://assets/cards/defense_008.webp",
+      "source_document": "技術卡_防守_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "b4d83e5c9bfb54365b5a03d4839b48b98f79ebff8b1ff1e2b354a1cff8dabeba",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf",
+      "source_pdf_sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "render_sha256": "4627348356b7651ee248e9ed98d829416fb9d6ad724d08e25843ab9b5de206a8",
+      "transparent_exterior_pixels": 1380,
+      "source_page": 6,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "defense_008",
+        "kind": "defense",
+        "label": "防守卡 08 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（防守）.docx",
+        "relationship": "rId11",
+        "media": "word/media/image8.jpg",
+        "document_order": 8,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "eb9251ce63fbb2495c6225048a42aeb927fccf732423d34732a2db7aee93c835",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "defense_007",
+      "kind": "defense",
+      "label": "防守卡 07 · 名稱待核對",
+      "texture": "res://assets/cards/defense_007.webp",
+      "source_document": "技術卡_防守_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "2fdf85ebb1cbe16000ec8b8697042435970f8d1895dee464243a4f02ca1c12d1",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf",
+      "source_pdf_sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "render_sha256": "dbfbde48e9803141b4e55803c044a54e85a6e4a8967cd3be6aa8e01b077fefca",
+      "transparent_exterior_pixels": 2825,
+      "source_page": 7,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "defense_007",
+        "kind": "defense",
+        "label": "防守卡 07 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（防守）.docx",
+        "relationship": "rId10",
+        "media": "word/media/image7.jpg",
+        "document_order": 7,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "416eefe97e5eca24c67f49e9b3f2c593edd0ce7fbaa9ed29ab2fe842aa73e9ca",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "defense_006",
+      "kind": "defense",
+      "label": "防守卡 06 · 名稱待核對",
+      "texture": "res://assets/cards/defense_006.webp",
+      "source_document": "技術卡_防守_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "9cd956a0dc3e1618af90a20f498bc077497d7496b9f19146fd7808b755c4ef39",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf",
+      "source_pdf_sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "render_sha256": "d55848c62f1a81c4c1e62c916d4f063dbf8536e410562ddb74835e8c6d40ac71",
+      "transparent_exterior_pixels": 1421,
+      "source_page": 8,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "defense_006",
+        "kind": "defense",
+        "label": "防守卡 06 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（防守）.docx",
+        "relationship": "rId9",
+        "media": "word/media/image6.jpg",
+        "document_order": 6,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "8354f5804b5c40b26a47181c6dee0e70d96dc08c28f84ccca7f5cb5a90c0688e",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "defense_005",
+      "kind": "defense",
+      "label": "防守卡 05 · 名稱待核對",
+      "texture": "res://assets/cards/defense_005.webp",
+      "source_document": "技術卡_防守_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "2e9a862c544ff6a1ea09e054b26560870cec9ac0cd254ca7a3562c15f8186687",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf",
+      "source_pdf_sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "render_sha256": "8f85b2a5c389f3b8ab313a1c3710ec2ec0357862ffb598ab10b5423d2cac0976",
+      "transparent_exterior_pixels": 2836,
+      "source_page": 9,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "defense_005",
+        "kind": "defense",
+        "label": "防守卡 05 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（防守）.docx",
+        "relationship": "rId8",
+        "media": "word/media/image5.jpg",
+        "document_order": 5,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "26578a02b185149331c4736b5c3ce54b46c2c51cb192ffe66818a066cf65f89a",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "defense_004",
+      "kind": "defense",
+      "label": "防守卡 04 · 名稱待核對",
+      "texture": "res://assets/cards/defense_004.webp",
+      "source_document": "技術卡_防守_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "b2adb19408ec9a7415c1de82ace73e7f0e17bff67ddb5bd2114ced3492350b34",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf",
+      "source_pdf_sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "render_sha256": "cb32146280fe47cd13a92ccc217e1d6694f9235120a6104b10300fc36893c2fc",
+      "transparent_exterior_pixels": 1386,
+      "source_page": 10,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "defense_004",
+        "kind": "defense",
+        "label": "防守卡 04 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（防守）.docx",
+        "relationship": "rId7",
+        "media": "word/media/image4.jpg",
+        "document_order": 4,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "8b046d1196b4efdbfc302d2177e7723dff7cb6be3be5430ea2f815c408058cb1",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "defense_003",
+      "kind": "defense",
+      "label": "防守卡 03 · 名稱待核對",
+      "texture": "res://assets/cards/defense_003.webp",
+      "source_document": "技術卡_防守_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "26747a987805bc2edc3e3ec69b701ffe9a2994e2422cc3b1dcb72b707d6e6789",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf",
+      "source_pdf_sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "render_sha256": "4e0083fab69a5d1c02e5d90353c6f1158f1b2e281770fb218e8b4f1252356fb6",
+      "transparent_exterior_pixels": 2311,
+      "source_page": 11,
+      "duplicate_source_pages": [
+        12
+      ],
+      "previous_source": {
+        "id": "defense_003",
+        "kind": "defense",
+        "label": "防守卡 03 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（防守）.docx",
+        "relationship": "rId6",
+        "media": "word/media/image3.jpg",
+        "document_order": 3,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "ffa527de24b0f5c09e07ede153835d684b9d6a9b7f6fbe92072f384c37bc5840",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "defense_002",
+      "kind": "defense",
+      "label": "防守卡 02 · 名稱待核對",
+      "texture": "res://assets/cards/defense_002.webp",
+      "source_document": "技術卡_防守_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "e74abc03e88c66bd5591975344696c638dc5771c613e0972b7b10d8fad2e0117",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf",
+      "source_pdf_sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "render_sha256": "121e0773e6a0fde7ec7510d555317384549ef5f29f3c105762b7c5e5cbbe0cdb",
+      "transparent_exterior_pixels": 1374,
+      "source_page": 13,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "defense_002",
+        "kind": "defense",
+        "label": "防守卡 02 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（防守）.docx",
+        "relationship": "rId5",
+        "media": "word/media/image2.jpg",
+        "document_order": 2,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "36c77a437d035bec1ca77fa3aaadae0dab6136412c6fd34e2e2511e36d05e75e",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "defense_001",
+      "kind": "defense",
+      "label": "防守卡 01 · 名稱待核對",
+      "texture": "res://assets/cards/defense_001.webp",
+      "source_document": "技術卡_防守_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "d631dbc0984872c7678f6a9e1b4512b88b09c33a2fdd344bf6eef13af2baa09f",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf",
+      "source_pdf_sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "render_sha256": "ef4688a5ec36902f897a2d5d2b21ac220b523929be02d09b94cd5b55f95d7e64",
+      "transparent_exterior_pixels": 1380,
+      "source_page": 14,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "defense_001",
+        "kind": "defense",
+        "label": "防守卡 01 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（防守）.docx",
+        "relationship": "rId4",
+        "media": "word/media/image1.jpg",
+        "document_order": 1,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "d9ef8251c86b0729d27f1f71cc5f5d6a50a73fdce5501b24b9fb46e87e1cea75",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_015",
+      "kind": "special",
+      "label": "特殊卡 15 · 名稱待核對",
+      "texture": "res://assets/cards/special_015.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "bc35db9bbd1902f01933672fbe858954d95a5530ada2d5c37364e50c202a26e6",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "aaaf6fd8a573bbe6eda68e297fbf871c91093ffb2c60a59d86788f714566d8b2",
+      "transparent_exterior_pixels": 9275,
+      "source_page": 2,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_015",
+        "kind": "special",
+        "label": "特殊卡 15 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId18",
+        "media": "word/media/image15.jpg",
+        "document_order": 15,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "115864195fd2803c9b18aefdb8863591096a2c99d87eb88a60fb26c3de35fa37",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_014",
+      "kind": "special",
+      "label": "特殊卡 14 · 名稱待核對",
+      "texture": "res://assets/cards/special_014.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "bd2ee6cb08f92c0c7bea9b234cbf71f1c2b81db96d1cf781231b3f3f1fac8468",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "5ca6321b6f83ee20833a29bece85801563179da414ebd14fce0995bbe9d48f8b",
+      "transparent_exterior_pixels": 2802,
+      "source_page": 3,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_014",
+        "kind": "special",
+        "label": "特殊卡 14 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId17",
+        "media": "word/media/image14.jpg",
+        "document_order": 14,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "a0457e9f5091db7298818fbf5c0adf44ebc3dc18cdf824313cc8d8b9af0fcc6e",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_013",
+      "kind": "special",
+      "label": "特殊卡 13 · 名稱待核對",
+      "texture": "res://assets/cards/special_013.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "d14ef875f98fde1cbc068c0554380201c80653b88230358aa4bc00da48cefe0a",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "f37a61ff9dc6a56d562a9fbc47aaa89640ec21fb64eb841814c4dbaa36c304f4",
+      "transparent_exterior_pixels": 6087,
+      "source_page": 4,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_013",
+        "kind": "special",
+        "label": "特殊卡 13 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId16",
+        "media": "word/media/image13.jpg",
+        "document_order": 13,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "312a31f6482e7948347f3b5bfdc196429da07d1dc2f7d80a6b35e1ade94c81d5",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_012",
+      "kind": "special",
+      "label": "特殊卡 12 · 名稱待核對",
+      "texture": "res://assets/cards/special_012.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "05a12f492eec4b5086ca6c5397bd1b9eb42d4c565f00fca0c92edf59b839a19a",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "e8ff20eb8aea79962850076e733b3fbe14892c8e33d926ae90f7093e25296bb4",
+      "transparent_exterior_pixels": 3564,
+      "source_page": 5,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_012",
+        "kind": "special",
+        "label": "特殊卡 12 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId15",
+        "media": "word/media/image12.jpg",
+        "document_order": 12,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "4737c64c86a1f47e61ae8855a391976b494815550e8340c0c22259a8d450a812",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_011",
+      "kind": "special",
+      "label": "特殊卡 11 · 名稱待核對",
+      "texture": "res://assets/cards/special_011.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "3f23c971f16e3584bc1cf6ca7fb5d547da6662d84bddbf613a0ec5ed4aa05a1e",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "6099d589661c3acc4667dccb2ff1566b560ff450456da106ac80e5b86e26d8ab",
+      "transparent_exterior_pixels": 6682,
+      "source_page": 6,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_011",
+        "kind": "special",
+        "label": "特殊卡 11 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId14",
+        "media": "word/media/image11.jpg",
+        "document_order": 11,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "8c78f38cea9d941817c7029f354760a1bf25fa3727ec2f16e0f85cc3459c0194",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_010",
+      "kind": "special",
+      "label": "特殊卡 10 · 名稱待核對",
+      "texture": "res://assets/cards/special_010.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "5727e15e8211c8a8ef4d4df51929e0399404818c6758284efa7354f9666eed9a",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "6e07d2ab442ddca9abaaf5df1cd3f037127fbaf95c8008ed763eda5c015ef0ff",
+      "transparent_exterior_pixels": 3585,
+      "source_page": 7,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_010",
+        "kind": "special",
+        "label": "特殊卡 10 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId13",
+        "media": "word/media/image10.jpg",
+        "document_order": 10,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "01062c5194a1cdf457f3089678c3d6ab9e0aeedf94115c0eee403a4637804bba",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_009",
+      "kind": "special",
+      "label": "特殊卡 09 · 名稱待核對",
+      "texture": "res://assets/cards/special_009.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "007818191f35fffcc8e35c76bf4dedfc43412e5ce81377b4d60347c7055654f3",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "36177785e00548dfd08dffa55b5300479b0e5a864547349e301b66115bd834ea",
+      "transparent_exterior_pixels": 2917,
+      "source_page": 8,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_009",
+        "kind": "special",
+        "label": "特殊卡 09 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId12",
+        "media": "word/media/image9.jpg",
+        "document_order": 9,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "e3e3ae95b8f6ff4fdaa45b9f0ecf8b8cd462b3b112ffacd61f4a67db9c1943d2",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_008",
+      "kind": "special",
+      "label": "特殊卡 08 · 名稱待核對",
+      "texture": "res://assets/cards/special_008.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "af02187caef4d3e0b31166602ecbea96e2ac7f685d667db942edd3f05c92c4eb",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "92915023abb8998a0eeb6321b3e4bcce2d5294834c3548175b58b62781ddc8ec",
+      "transparent_exterior_pixels": 2013,
+      "source_page": 9,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_008",
+        "kind": "special",
+        "label": "特殊卡 08 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId11",
+        "media": "word/media/image8.jpg",
+        "document_order": 8,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "ab578940505b8f5fcf7ca30fd0115551b8076b64cf2ee05d035357384969a433",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_007",
+      "kind": "special",
+      "label": "特殊卡 07 · 名稱待核對",
+      "texture": "res://assets/cards/special_007.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "0756c98b72c01287fe569b0035f734c29085b899bea8ca0d272995abad27e718",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "dcd1efe5309ccae08dc059059b7f41ab3b03e57cc4dca1feeeeba62a7d5868a4",
+      "transparent_exterior_pixels": 7126,
+      "source_page": 10,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_007",
+        "kind": "special",
+        "label": "特殊卡 07 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId10",
+        "media": "word/media/image7.jpg",
+        "document_order": 7,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "6595678d5a8f8182ad0ae499cc7412f9991afa18d4cb108bf37eb8f293a37508",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_006",
+      "kind": "special",
+      "label": "特殊卡 06 · 名稱待核對",
+      "texture": "res://assets/cards/special_006.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "f0ba493de2fcb3943e12a98b5a99a1f5ccfafbd254fc7a38b623cb01fca0fdec",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "e4de29c01615656c555974f116e08e5e09b375c64fe3d5a6c8963ab622f384d3",
+      "transparent_exterior_pixels": 2036,
+      "source_page": 11,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_006",
+        "kind": "special",
+        "label": "特殊卡 06 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId9",
+        "media": "word/media/image6.jpg",
+        "document_order": 6,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "5280b94df5d29eb63f8562a0d64390db3a31eee510572d31a18116870f6555b8",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_005",
+      "kind": "special",
+      "label": "特殊卡 05 · 名稱待核對",
+      "texture": "res://assets/cards/special_005.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "cd59dcac973ece2f1daef5b8c0a725d4bc98bd4a5de300e0fce48983bca6af96",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "b6dea439f61c8f3bb988192cef9db842d78dc4a7d1de749c3333f71535c05b29",
+      "transparent_exterior_pixels": 4545,
+      "source_page": 12,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_005",
+        "kind": "special",
+        "label": "特殊卡 05 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId8",
+        "media": "word/media/image5.jpg",
+        "document_order": 5,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "f27abd10e4238c5771f647f0e2f4365c4c526612fbefbd55a05f6b81c517153c",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_004",
+      "kind": "special",
+      "label": "特殊卡 04 · 名稱待核對",
+      "texture": "res://assets/cards/special_004.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "13b3afd2c8d66ff3fcf55ba5fcebd7408136aa66e892cdc0df54d3b0d279c4a5",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "9b29dee8e1460dd7e30e403e8ef81cfe3e852d537771e57e84d99d7a3d29fe20",
+      "transparent_exterior_pixels": 4045,
+      "source_page": 13,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_004",
+        "kind": "special",
+        "label": "特殊卡 04 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId7",
+        "media": "word/media/image4.jpg",
+        "document_order": 4,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "be0c26aa62f828ba297cdb7a58a0b30f478d19b28956556c791d661165b3e577",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_003",
+      "kind": "special",
+      "label": "特殊卡 03 · 名稱待核對",
+      "texture": "res://assets/cards/special_003.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "104982225564dfdcf59f622f76e464d602adae0e7ad3a0ea71b24e942f1d1813",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "46387248cbaff122c5af3d22922d4e1878df7a3d066616c678f191f3b8d2efb1",
+      "transparent_exterior_pixels": 4534,
+      "source_page": 14,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_003",
+        "kind": "special",
+        "label": "特殊卡 03 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId6",
+        "media": "word/media/image3.jpg",
+        "document_order": 3,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "38a6192a735afa311314e82e054c7e64686cba182606d624aa4229a3db63521e",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_002",
+      "kind": "special",
+      "label": "特殊卡 02 · 名稱待核對",
+      "texture": "res://assets/cards/special_002.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "9364e39fb8edcfa97e20d73d4fe9b99b2d693b410f0366f02454b2629e7f076a",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "d0c45de3356461f5bcf9c8d870da67bdd433c2a66c4f16c99906a63107333740",
+      "transparent_exterior_pixels": 11024,
+      "source_page": 15,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_002",
+        "kind": "special",
+        "label": "特殊卡 02 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId5",
+        "media": "word/media/image2.jpg",
+        "document_order": 2,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "0a7e91106bee2ffc34424fe6d59071231ab10a5b880410ec866c335b4377a19f",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "special_001",
+      "kind": "special",
+      "label": "特殊卡 01 · 名稱待核對",
+      "texture": "res://assets/cards/special_001.webp",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "f8ca713bcb14bc421aa1eff3ee42e004861cac045ec7cb18943a98359f34178e",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "render_sha256": "504cde27718b3959d579b0bc67317aac50cfd7c13a95a945093a6974cb0880d0",
+      "transparent_exterior_pixels": 10921,
+      "source_page": 16,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "special_001",
+        "kind": "special",
+        "label": "特殊卡 01 · 名稱待核對",
+        "source_document": "/Users/wei/Downloads/資得其樂桌遊附件/特殊卡/特殊卡.docx",
+        "relationship": "rId4",
+        "media": "word/media/image1.jpg",
+        "document_order": 1,
+        "source_size": [
+          1086,
+          1448
+        ],
+        "texture_size": [
+          1000,
+          1333
+        ],
+        "sha256": "b6171d36e80d6fd0e724b53e54b3a8867f7dabf5928520ff5f13cf6c37de30ab",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "id": "root_001",
+      "kind": "root",
+      "label": "ROOT 萬能卡",
+      "texture": "res://assets/board/root.webp",
+      "sha256": "1b14ec4751c674b11ac69813426ed1998075d0d8ab6d648d13d3ab0755f3584e",
+      "effect_verified": false,
+      "physical_count": null,
+      "source_pdf": "source_archive/cards_20261014/萬能卡_70x120mm.pdf",
+      "source_document": "萬能卡_70x120mm.pdf",
+      "source_pdf_sha256": "fa457fca513956c1c5eb8fa917042545ed3adc97dfae8d8d99f07871c263b109",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "render_sha256": "6ec7b53897ca68d0ae4c9d172dad93cfdde4fba5b3aa9197a4fd811cd16f583b",
+      "transparent_exterior_pixels": 1904,
+      "source_page": 2,
+      "duplicate_source_pages": [],
+      "previous_source": {
+        "id": "root_001",
+        "kind": "root",
+        "label": "ROOT 萬能卡",
+        "source_file": "/Users/wei/Downloads/資得其樂桌遊附件/技術卡/技術卡（萬能卡）.JPG",
+        "sha256": "0dc840c590ae3694ecd44da3f30e94be73ce4793fe59667e2f88ee1e74c0f8bb",
+        "effect_verified": false,
+        "physical_count": null
+      }
+    },
+    {
+      "source_pdf": "source_archive/cards_20261014/角色卡_70x120mm.pdf",
+      "source_document": "角色卡_70x120mm.pdf",
+      "source_pdf_sha256": "27e0b9abba55eb8f23e6bcaad53546491d6f353588ca676db68ce773e643a600",
+      "id": "role_chief",
+      "kind": "role",
+      "texture": "res://assets/cards/role_chief.webp",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "635947ddba6c510e983461b2d1922dbe0b5cf88e6dcb7c04eeb8f573d5a7d998",
+      "render_sha256": "44650c636e0523f8b60e2f3da4d813b0f10fa155ad2cd343d550ce8fa9fc50f9",
+      "transparent_exterior_pixels": 2028,
+      "label": "資安長",
+      "source_page": 2,
+      "duplicate_source_pages": [],
+      "physical_count": null,
+      "effect_verified": false
+    },
+    {
+      "source_pdf": "source_archive/cards_20261014/角色卡_70x120mm.pdf",
+      "source_document": "角色卡_70x120mm.pdf",
+      "source_pdf_sha256": "27e0b9abba55eb8f23e6bcaad53546491d6f353588ca676db68ce773e643a600",
+      "id": "role_insider",
+      "kind": "role",
+      "texture": "res://assets/cards/role_insider.webp",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "ee71c7ff8632b03d9d717e2789eeb28eaaf0b9f5f352be2cfbb9fb33bd6caf1d",
+      "render_sha256": "6aa7e3b469a502639921be2790c7fc05bbb2f324d44d2847175d95733e8e2b58",
+      "transparent_exterior_pixels": 2054,
+      "label": "內鬼",
+      "source_page": 3,
+      "duplicate_source_pages": [],
+      "physical_count": null,
+      "effect_verified": false
+    },
+    {
+      "source_pdf": "source_archive/cards_20261014/角色卡_70x120mm.pdf",
+      "source_document": "角色卡_70x120mm.pdf",
+      "source_pdf_sha256": "27e0b9abba55eb8f23e6bcaad53546491d6f353588ca676db68ce773e643a600",
+      "id": "role_engineer",
+      "kind": "role",
+      "texture": "res://assets/cards/role_engineer.webp",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "610a4d1190cb04dfe73a26b1da9b2cf786924e81484799e8f15a39c1c1323167",
+      "render_sha256": "8c70e967df92895d58915abd1cbd95ce34c574a36b970b9dbd31fea5a48c4419",
+      "transparent_exterior_pixels": 1957,
+      "label": "藍隊工程師",
+      "source_page": 4,
+      "duplicate_source_pages": [],
+      "physical_count": null,
+      "effect_verified": false
+    }
+  ],
+  "backs": {
+    "event": {
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_document": "事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "page": 1,
+      "id": "back_event",
+      "kind": "event",
+      "side": "back",
+      "texture": "res://assets/cards/back_event.webp",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "d560dbdca55b6172445f8268e594e982e71a726d1000d14bffeeef56f35f0560",
+      "render_sha256": "de8775c830a1bc1690b128caf9069b4390e3b33714a963a95580d44c3180906a",
+      "transparent_exterior_pixels": 6765
+    },
+    "attack": {
+      "source_pdf": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf",
+      "source_document": "技術卡_攻擊_70x120mm.pdf",
+      "source_pdf_sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "page": 1,
+      "id": "back_attack",
+      "kind": "attack",
+      "side": "back",
+      "texture": "res://assets/cards/back_attack.webp",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "f3625ed5ca8436b95307e4c630824badf52b1773ae1577c8b6cd246808362011",
+      "render_sha256": "48c639cae3fe0b0b940a473d97dfbc7f45fd808415a0b9a4ee652f1bdb22b495",
+      "transparent_exterior_pixels": 2335
+    },
+    "defense": {
+      "source_pdf": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf",
+      "source_document": "技術卡_防守_70x120mm.pdf",
+      "source_pdf_sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "page": 1,
+      "id": "back_defense",
+      "kind": "defense",
+      "side": "back",
+      "texture": "res://assets/cards/back_defense.webp",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "f3625ed5ca8436b95307e4c630824badf52b1773ae1577c8b6cd246808362011",
+      "render_sha256": "48c639cae3fe0b0b940a473d97dfbc7f45fd808415a0b9a4ee652f1bdb22b495",
+      "transparent_exterior_pixels": 2335
+    },
+    "special": {
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "page": 1,
+      "id": "back_special",
+      "kind": "special",
+      "side": "back",
+      "texture": "res://assets/cards/back_special.webp",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "206955ea25e8f7e3600bbab5b17dd1572869102cafb44bb90ee89180bcb46337",
+      "render_sha256": "261ade655ca08ea5c90d9e5b832eeeae1589f8877d32a0e80d413c4d4a007792",
+      "transparent_exterior_pixels": 2231
+    },
+    "root": {
+      "source_pdf": "source_archive/cards_20261014/萬能卡_70x120mm.pdf",
+      "source_document": "萬能卡_70x120mm.pdf",
+      "source_pdf_sha256": "fa457fca513956c1c5eb8fa917042545ed3adc97dfae8d8d99f07871c263b109",
+      "page": 1,
+      "id": "back_root",
+      "kind": "root",
+      "side": "back",
+      "texture": "res://assets/cards/back_root.webp",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "f3625ed5ca8436b95307e4c630824badf52b1773ae1577c8b6cd246808362011",
+      "render_sha256": "48c639cae3fe0b0b940a473d97dfbc7f45fd808415a0b9a4ee652f1bdb22b495",
+      "transparent_exterior_pixels": 2335
+    },
+    "role": {
+      "source_pdf": "source_archive/cards_20261014/角色卡_70x120mm.pdf",
+      "source_document": "角色卡_70x120mm.pdf",
+      "source_pdf_sha256": "27e0b9abba55eb8f23e6bcaad53546491d6f353588ca676db68ce773e643a600",
+      "page": 1,
+      "id": "back_role",
+      "kind": "role",
+      "side": "back",
+      "texture": "res://assets/cards/back_role.webp",
+      "texture_size": [
+        840,
+        1440
+      ],
+      "sha256": "92cb6f123b0354ae39c0931552f0b62f9fa37d5066da0520d74023b148c890ae",
+      "render_sha256": "bd64562fb5c189cb5aad25a1834ef0d40091d131a6ab03b2fc4358c51d19cc5f",
+      "transparent_exterior_pixels": 2108
+    }
+  },
+  "sources": [
+    {
+      "source_pdf": "source_archive/cards_20261014/事件卡_70x120mm.pdf",
+      "source_document": "事件卡_70x120mm.pdf",
+      "source_pdf_sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "page_count": 47,
+      "back_page": 1,
+      "kind": "event"
+    },
+    {
+      "source_pdf": "source_archive/cards_20261014/技術卡_攻擊_70x120mm.pdf",
+      "source_document": "技術卡_攻擊_70x120mm.pdf",
+      "source_pdf_sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "page_count": 13,
+      "back_page": 1,
+      "kind": "attack"
+    },
+    {
+      "source_pdf": "source_archive/cards_20261014/技術卡_防守_70x120mm.pdf",
+      "source_document": "技術卡_防守_70x120mm.pdf",
+      "source_pdf_sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "page_count": 14,
+      "back_page": 1,
+      "kind": "defense"
+    },
+    {
+      "source_pdf": "source_archive/cards_20261014/特殊卡_70x120mm.pdf",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_pdf_sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "page_count": 16,
+      "back_page": 1,
+      "kind": "special"
+    },
+    {
+      "source_pdf": "source_archive/cards_20261014/萬能卡_70x120mm.pdf",
+      "source_document": "萬能卡_70x120mm.pdf",
+      "source_pdf_sha256": "fa457fca513956c1c5eb8fa917042545ed3adc97dfae8d8d99f07871c263b109",
+      "page_count": 2,
+      "back_page": 1,
+      "kind": "root"
+    },
+    {
+      "source_pdf": "source_archive/cards_20261014/角色卡_70x120mm.pdf",
+      "source_document": "角色卡_70x120mm.pdf",
+      "source_pdf_sha256": "27e0b9abba55eb8f23e6bcaad53546491d6f353588ca676db68ce773e643a600",
+      "page_count": 4,
+      "back_page": 1,
+      "kind": "role"
+    }
+  ]
+}

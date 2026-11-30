@@ -1,0 +1,122 @@
+[
+  {
+    "id": "char_01",
+    "path": "res://assets/models/char_01.glb",
+    "source": "char_01_20260924_v02_rigged/char_01.glb",
+    "sha256": "101f6825e96233aefdcd46115e58bbfb52941f5ad4398afb1a569d7438ab7b75",
+    "idle": "seated_idle",
+    "hold": "seated_hold_cards",
+    "seat_surface_y": 0.382571,
+    "model_offset": [
+      0,
+      0,
+      0
+    ],
+    "model_yaw": 0,
+    "eye_offset_from_head": [
+      0,
+      0.09,
+      0.1
+    ]
+  },
+  {
+    "id": "char_02",
+    "path": "res://assets/models/char_02.glb",
+    "source": "char_02_delivery_v01/char_02.glb",
+    "sha256": "b73cc3eda31772c0219a2c6b383ca2f01e1212baa7fef79a9af31ee6b6a0e32b",
+    "idle": "seated_idle",
+    "hold": "seated_hold_cards",
+    "seat_surface_y": 0.380984,
+    "model_offset": [
+      0,
+      0,
+      0
+    ],
+    "model_yaw": 0,
+    "eye_offset_from_head": [
+      0,
+      0.09,
+      0.1
+    ]
+  },
+  {
+    "id": "char_03",
+    "path": "res://assets/models/char_03.glb",
+    "source": "char_03_delivery_v01/char_03.glb",
+    "sha256": "49e888aafda7ff2b5130b3dd8ec4f796a88f14f323ee46c3d64a7a09ae5c6678",
+    "idle": "seated_idle",
+    "hold": "seated_hold_cards",
+    "seat_surface_y": 0.415973,
+    "model_offset": [
+      0,
+      0,
+      0
+    ],
+    "model_yaw": 0,
+    "eye_offset_from_head": [
+      0,
+      0.09,
+      0.1
+    ]
+  },
+  {
+    "id": "char_04",
+    "path": "res://assets/models/char_04.glb",
+    "source": "char_04_delivery_v01/char_04.glb",
+    "sha256": "ffc71f92ae268438caececfe915d3757cc95b7ef6737d8a720b250166e7a8d5e",
+    "idle": "seated_idle",
+    "hold": "seated_hold_cards",
+    "seat_surface_y": 0.355448,
+    "model_offset": [
+      0,
+      0,
+      0
+    ],
+    "model_yaw": 0,
+    "eye_offset_from_head": [
+      0,
+      0.09,
+      0.1
+    ]
+  },
+  {
+    "id": "char_05",
+    "path": "res://assets/models/char_05.glb",
+    "source": "char_05_delivery_v01/char_05.glb",
+    "sha256": "709c29c635f8df43c2e83b627528304f33e9a4cb8f59764cff4aec6d0576fc00",
+    "idle": "seated_idle",
+    "hold": "seated_hold_cards",
+    "seat_surface_y": 0.358098,
+    "model_offset": [
+      0,
+      0,
+      0
+    ],
+    "model_yaw": 0,
+    "eye_offset_from_head": [
+      0,
+      0.09,
+      0.1
+    ]
+  },
+  {
+    "id": "char_06",
+    "path": "res://assets/models/char_06.glb",
+    "source": "char_06_delivery_v01/char_06.glb",
+    "sha256": "93690ef41c831c47a62c5df7afa3da61ff8dae3e4d2f05da72d1bce19678cedc",
+    "idle": "seated_idle",
+    "hold": "seated_hold_cards",
+    "seat_surface_y": 0.398009,
+    "model_offset": [
+      0,
+      0,
+      0
+    ],
+    "model_yaw": 0,
+    "eye_offset_from_head": [
+      0,
+      0.09,
+      0.1
+    ]
+  }
+]

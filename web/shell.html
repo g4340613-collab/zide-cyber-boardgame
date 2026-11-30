@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>資得其樂　桌遊小屋</title>
+<link rel="stylesheet" href="cloud.css"><link rel="stylesheet" href="chat.css"><link rel="stylesheet" href="tutorial_video.css"><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#efa343}#canvas{display:block;width:100%!important;height:100%!important;outline:0;touch-action:none}#loading{position:fixed;inset:0;display:grid;place-content:center;text-align:center;gap:20px;font:20px CyberRounded,sans-serif;color:#382719;background:#efa343;z-index:5}#loading h1{font-size:44px;letter-spacing:.25em}#loading p{max-width:520px;padding:0 24px;line-height:1.6}#portrait{display:none;position:fixed;inset:0;z-index:100;place-content:center;background:#efa343;color:#382719;font:24px CyberRounded,sans-serif;text-align:center}@media(orientation:portrait) and (max-width:700px){#portrait{display:grid}}</style>
+<script src="config.js"></script><script defer src="vendor/cloud.bundle.js"></script>$GODOT_HEAD_INCLUDE</head>
+<body><canvas id="canvas" tabindex="0" aria-label="資得其樂 3D 桌遊房間"></canvas><div id="loading"><h1>資得其樂</h1><p id="progress">正在打開桌遊小屋…</p></div><div id="portrait">請將裝置轉為橫向<br>以查看桌面與手牌</div>
+<script src="$GODOT_URL"></script><script>
+const engine=new Engine($GODOT_CONFIG);
+// Match the rendering buffer to its actual CSS area when chat occupies the side.
+const gameCanvas=document.getElementById('canvas');
+function fitGameCanvas(){const r=gameCanvas.getBoundingClientRect(),ratio=window.devicePixelRatio||1;const w=Math.max(1,Math.round(r.width*ratio)),h=Math.max(1,Math.round(r.height*ratio));if(gameCanvas.width!==w)gameCanvas.width=w;if(gameCanvas.height!==h)gameCanvas.height=h;}
+new ResizeObserver(fitGameCanvas).observe(gameCanvas);window.addEventListener('resize',fitGameCanvas);fitGameCanvas();
+engine.startGame({canvas:gameCanvas,canvasResizePolicy:0,onProgress:(current,total)=>{const progress=document.getElementById('progress');if(!progress)return;progress.textContent=total?`正在載入 ${Math.round(current/total*100)}%`:'正在載入房間與角色…';}}).then(()=>{document.getElementById('loading')?.remove();document.getElementById('canvas').focus();}).catch(()=>{document.getElementById('progress').textContent='無法啟動 WebGL 房間。請使用支援 WebGL 2 的瀏覽器，或改用 Godot 編輯器。詳見 README。';});
+</script></body></html>

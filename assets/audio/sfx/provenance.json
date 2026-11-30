@@ -1,0 +1,137 @@
+{
+  "click": {
+    "sources": [
+      [
+        0,
+        "card-place-2",
+        0.5
+      ]
+    ],
+    "seconds": 0.2261451247165533,
+    "peak": 0.16
+  },
+  "deal": {
+    "sources": [
+      [
+        0,
+        "card-slide-1",
+        1
+      ]
+    ],
+    "seconds": 0.09825396825396826,
+    "peak": 0.32
+  },
+  "play": {
+    "sources": [
+      [
+        0,
+        "card-place-1",
+        1
+      ]
+    ],
+    "seconds": 0.11732426303854876,
+    "peak": 0.32
+  },
+  "discard": {
+    "sources": [
+      [
+        0,
+        "card-shove-1",
+        1
+      ]
+    ],
+    "seconds": 0.38095238095238093,
+    "peak": 0.32
+  },
+  "flip": {
+    "sources": [
+      [
+        0,
+        "card-fan-1",
+        1
+      ]
+    ],
+    "seconds": 0.6463945578231293,
+    "peak": 0.32
+  },
+  "special": {
+    "sources": [
+      [
+        0,
+        "card-slide-3",
+        0.6
+      ],
+      [
+        0.16,
+        "card-place-3",
+        0.7
+      ]
+    ],
+    "seconds": 0.5583446712018141,
+    "peak": 0.32
+  },
+  "settle": {
+    "sources": [
+      [
+        0,
+        "card-place-1",
+        0.7
+      ],
+      [
+        0.12,
+        "card-place-2",
+        0.6
+      ]
+    ],
+    "seconds": 0.3461451247165533,
+    "peak": 0.32
+  },
+  "win": {
+    "sources": [
+      [
+        0,
+        "card-fan-1",
+        0.6
+      ],
+      [
+        0.22,
+        "card-place-2",
+        0.7
+      ],
+      [
+        0.4,
+        "card-place-3",
+        0.5
+      ]
+    ],
+    "seconds": 0.6463945578231293,
+    "peak": 0.32
+  },
+  "warning": {
+    "sources": [
+      [
+        0,
+        "card-place-2",
+        0.4
+      ],
+      [
+        0.16,
+        "card-place-2",
+        0.3
+      ]
+    ],
+    "seconds": 0.38614512471655327,
+    "peak": 0.16
+  },
+  "source_sha256": {
+    "card-shuffle.ogg": "96c84883a30845ede723a4cf2e8369e9837e7dd4e0d4eb0212b0a7ed21b0f544",
+    "card-slide-3.ogg": "af2ab62656cb3df73316ce5771b8ee1111a840962b21607e3202151e7413c52c",
+    "card-slide-2.ogg": "e674a1679ec87b507047fe012d068ad2c412125f56186f0e732684705c2a6888",
+    "card-slide-1.ogg": "006cf9822d15d7063f8899e56041f41646df30adb6fbd8b974ee5d5420012690",
+    "card-place-2.ogg": "903d5050718595e87864dd755643b476ab1a5533080dcc2dddc72570d33ba9f8",
+    "card-place-3.ogg": "1d988631a6e5201ed1bb0d728f2e43a3ec79401258426858793598044ac95841",
+    "card-shove-1.ogg": "1ea667aa6795d5f14239192116ebcbd8f3f47eb1c7faaf2ec56844b9067b8b06",
+    "card-place-1.ogg": "d8f26c33a665dcbdcc6f632f6050bc9dd548feb0d4942d4547615926d3926810",
+    "card-fan-1.ogg": "7a9758ccad8899baef1b9f60b4064e4baa724a548293832fdaea07e6e07e638d"
+  }
+}

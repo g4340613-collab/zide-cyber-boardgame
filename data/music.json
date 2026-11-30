@@ -1,0 +1,26 @@
+[
+  {
+    "id": "lobby",
+    "source": "/Users/wei/Downloads/入口音樂.mp3",
+    "file": "res://assets/audio/lobby.mp3",
+    "sha256": "675ab20a79ba52c5b38805d759bf966f63dfeac45799c57844968cc08cf08943",
+    "loop": true,
+    "loop_offset": 0
+  },
+  {
+    "id": "game1",
+    "source": "/Users/wei/Downloads/遊戲1音樂.mp3",
+    "file": "res://assets/audio/game1.mp3",
+    "sha256": "388932d838a4af73270a7b114998fe3a40b512a7876c4fd2f69a5d699583c5e3",
+    "loop": true,
+    "loop_offset": 0
+  },
+  {
+    "id": "game2",
+    "source": "/Users/wei/Downloads/遊戲2音樂.mp3",
+    "file": "res://assets/audio/game2.mp3",
+    "sha256": "07c589be9686bb49344175b522f2804b6d62d390f770070c9a321f170deb030b",
+    "loop": true,
+    "loop_offset": 0
+  }
+]

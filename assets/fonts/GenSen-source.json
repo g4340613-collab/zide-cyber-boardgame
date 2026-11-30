@@ -1,0 +1,20 @@
+[
+  {
+    "file": "GenSenRounded2TW-B.otf",
+    "source": "https://raw.githubusercontent.com/ButTaiwan/gensen-font/master/otf/TW/GenSenRounded2TW-B.otf",
+    "sha256": "050f9ebf394faab3c0ba59092ae3e4b6686b349eadb3018d76d385c5829a1267",
+    "bytes": 15807568
+  },
+  {
+    "file": "GenSenRounded2TW-H.otf",
+    "source": "https://raw.githubusercontent.com/ButTaiwan/gensen-font/master/otf/TW/GenSenRounded2TW-H.otf",
+    "sha256": "1088f309fbc3d10d40b2b0e6ef3b965a881066c021f341fd8afd4eb751564ad6",
+    "bytes": 15684388
+  },
+  {
+    "file": "GenSen-OFL-1.1.txt",
+    "source": "https://raw.githubusercontent.com/ButTaiwan/gensen-font/master/SIL_Open_Font_License_1.1.txt",
+    "sha256": "d84b652ca46586043946969a33c1dbf5a43028440825ae744a325965bec4c8fb",
+    "bytes": 4464
+  }
+]

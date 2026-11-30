@@ -1,0 +1,49 @@
+{
+  "version": "2026-10-15-short",
+  "source": "/Users/wei/Downloads/資得其樂桌遊附件/短版資得其樂遊戲板.png",
+  "archived_original": "source_archive/board_20261015/短版資得其樂遊戲板.png",
+  "source_sha256": "cd91aa90469ae70967ae65e842d866edce94d34cde3eb9e99c64820a41889ea8",
+  "source_size": [
+    1738,
+    905
+  ],
+  "texture": "res://assets/board/cdm.webp",
+  "texture_size": [
+    1738,
+    905
+  ],
+  "texture_sha256": "4dcdd000b82809dd994896e89fbb8d69b01360a8aac4796a4fc8f0f2dae51769",
+  "reference_size": [
+    1738,
+    905
+  ],
+  "marker_centers_px": {
+    "user": [
+      531,
+      289
+    ],
+    "app": [
+      1164,
+      291
+    ],
+    "network": [
+      1609,
+      287
+    ],
+    "device": [
+      295,
+      777
+    ],
+    "data": [
+      1584,
+      778
+    ]
+  },
+  "play_safe_rect_px": [
+    460,
+    490,
+    816,
+    297
+  ],
+  "notes": "Lossless format conversion only; original card pools and rules unchanged."
+}

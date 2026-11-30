@@ -1,0 +1,17 @@
+extends SceneTree
+func capture(path: String) -> void:
+	await process_frame;RenderingServer.force_draw();root.get_texture().get_image().save_png(path)
+func run() -> void:
+	root.size=Vector2i(793,680)
+	var app=load("res://scenes/main.tscn").instantiate();root.add_child(app);await create_timer(1.5).timeout
+	app.tutorial.start();app.tutorial.mode="game2";app.tutorial.step="event";app.tutorial.render();await create_timer(.4).timeout
+	await capture("res://qa/interactive_tutorial_20261027/choose_event.png")
+	app.tutorial.event_id="event_018";app.tutorial.step="attack";app.tutorial.render();await create_timer(.4).timeout
+	await capture("res://qa/interactive_tutorial_20261027/choose_card.png")
+	app.entered=true;app.session.events=[{"asset":"event_018","uid":"test"}];app.show_event_reading(0);await create_timer(.4).timeout
+	await capture("res://qa/interactive_tutorial_20261027/event_panel.png")
+	root.size=Vector2i(844,390);await create_timer(.4).timeout
+	app.tutorial.start();app.tutorial.mode="game2";app.tutorial.step="attack";app.tutorial.render();await create_timer(.4).timeout
+	await capture("res://qa/interactive_tutorial_20261027/landscape.png")
+	app.queue_free();await process_frame;quit()
+func _initialize() -> void:call_deferred("run")

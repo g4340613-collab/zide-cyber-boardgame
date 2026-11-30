@@ -1,0 +1,155 @@
+{
+  "cards": {
+    "special_001": {
+      "label": "Red Ball給你一對翅膀",
+      "text": "此牌只能在回合開始前使用，立刻刷新事件區的事件卡",
+      "effect": "refresh",
+      "trigger": false,
+      "source_sha256": "f8ca713bcb14bc421aa1eff3ee42e004861cac045ec7cb18943a98359f34178e",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 16,
+      "reviewed_on": "2026-10-16"
+    },
+    "special_002": {
+      "label": "資料備份",
+      "text": "從棄牌區選1張技術卡作為當回合的臨時技術卡",
+      "effect": "recover",
+      "trigger": false,
+      "source_sha256": "9364e39fb8edcfa97e20d73d4fe9b99b2d693b410f0366f02454b2629e7f076a",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 15,
+      "reviewed_on": "2026-10-16"
+    },
+    "special_003": {
+      "label": "特權升級",
+      "text": "立即無效任何一張特殊卡效果",
+      "effect": "counter",
+      "trigger": false,
+      "source_sha256": "104982225564dfdcf59f622f76e464d602adae0e7ad3a0ea71b24e942f1d1813",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 14,
+      "reviewed_on": "2026-10-16"
+    },
+    "special_004": {
+      "label": "事件預警",
+      "text": "查看事件牌堆頂2張，選1張放回頂部，另一張放到底部",
+      "effect": "forecast",
+      "trigger": false,
+      "source_sha256": "13b3afd2c8d66ff3fcf55ba5fcebd7408136aa66e892cdc0df54d3b0d279c4a5",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 13,
+      "reviewed_on": "2026-10-16"
+    },
+    "special_005": {
+      "label": "機房斷電系統崩潰",
+      "text": "所有玩家棄掉所有手牌，並重新抽取",
+      "effect": "blackout",
+      "trigger": true,
+      "source_sha256": "cd59dcac973ece2f1daef5b8c0a725d4bc98bd4a5de300e0fce48983bca6af96",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 12,
+      "reviewed_on": "2026-10-16"
+    },
+    "special_006": {
+      "label": "緊急修補",
+      "text": "本回合事件處理失敗時不增加感染",
+      "effect": "shield",
+      "trigger": false,
+      "source_sha256": "f0ba493de2fcb3943e12a98b5a99a1f5ccfafbd254fc7a38b623cb01fca0fdec",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 11,
+      "reviewed_on": "2026-10-16"
+    },
+    "special_007": {
+      "label": "漏洞懸賞",
+      "text": "使用時事件成功處理完成，獲得的分數額外+1",
+      "effect": "bonus",
+      "trigger": false,
+      "source_sha256": "0756c98b72c01287fe569b0035f734c29085b899bea8ca0d272995abad27e718",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 10,
+      "reviewed_on": "2026-10-16"
+    },
+    "special_008": {
+      "label": "暗網交易",
+      "text": "指定一名玩家，立即從技術卡牌堆抽取2張卡加入手牌",
+      "effect": "draw_two",
+      "trigger": false,
+      "source_sha256": "af02187caef4d3e0b31166602ecbea96e2ac7f685d667db942edd3f05c92c4eb",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 9,
+      "reviewed_on": "2026-10-16"
+    },
+    "special_009": {
+      "label": "惡意程式持續擴散",
+      "text": "如果當回合成功處理事件時，獲得的分數-1",
+      "effect": "penalty",
+      "trigger": true,
+      "source_sha256": "007818191f35fffcc8e35c76bf4dedfc43412e5ce81377b4d60347c7055654f3",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 8,
+      "reviewed_on": "2026-10-16"
+    },
+    "special_010": {
+      "label": "勒索病毒啟動",
+      "text": "本回合處理事件時，其中一種所需技術卡需額外多出1張",
+      "effect": "ransom",
+      "trigger": true,
+      "source_sha256": "5727e15e8211c8a8ef4d4df51929e0399404818c6758284efa7354f9666eed9a",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 7,
+      "reviewed_on": "2026-10-16"
+    },
+    "special_011": {
+      "label": "風險轉移",
+      "text": "可減少一張技術卡的使用，但事件成功後獲得的分數-1",
+      "effect": "reduce",
+      "trigger": false,
+      "source_sha256": "3f23c971f16e3584bc1cf6ca7fb5d547da6662d84bddbf613a0ec5ed4aa05a1e",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 6,
+      "reviewed_on": "2026-10-16"
+    },
+    "special_012": {
+      "label": "限制行動",
+      "text": "指定一名玩家，禁止出牌一個回合（遊戲1：資安長當回合可出牌數量增加為2張）",
+      "effect": "restrict",
+      "trigger": false,
+      "source_sha256": "05a12f492eec4b5086ca6c5397bd1b9eb42d4c565f00fca0c92edf59b839a19a",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 5,
+      "reviewed_on": "2026-10-16"
+    },
+    "special_013": {
+      "label": "重新來過",
+      "text": "指定一名玩家，棄掉手牌重新抽取",
+      "effect": "redraw",
+      "trigger": false,
+      "source_sha256": "d14ef875f98fde1cbc068c0554380201c80653b88230358aa4bc00da48cefe0a",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 4,
+      "reviewed_on": "2026-10-16"
+    },
+    "special_014": {
+      "label": "立即稽查",
+      "text": "指定一名玩家，立即查看他的所有手牌",
+      "effect": "audit",
+      "trigger": false,
+      "source_sha256": "bd2ee6cb08f92c0c7bea9b234cbf71f1c2b81db96d1cf781231b3f3f1fac8468",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 3,
+      "reviewed_on": "2026-10-16"
+    },
+    "special_015": {
+      "label": "1+1>2",
+      "text": "玩家可從自己手牌中任意挑選2張技術卡換為1張ROOT",
+      "effect": "exchange",
+      "trigger": false,
+      "source_sha256": "bc35db9bbd1902f01933672fbe858954d95a5530ada2d5c37364e50c202a26e6",
+      "source_document": "特殊卡_70x120mm.pdf",
+      "source_page": 2,
+      "reviewed_on": "2026-10-16"
+    }
+  },
+  "scope": "Local prototype, visually reviewed 15 latest PDF faces. Unresolved interpretations remain explicitly disabled."
+}

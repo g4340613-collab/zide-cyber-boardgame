@@ -1,0 +1,149 @@
+{
+  "version": "2026-10-14",
+  "review": "Visually reviewed rendered PDF pages; source images matched original stable IDs. Repeated artwork is an alias, not a deck count. pages starts at PDF page 2.",
+  "documents": [
+    {
+      "file": "事件卡_70x120mm.pdf",
+      "sha256": "ca6f0a75087e850fbdac9f4ddca071305728398586f7eda83524840acd02b2f5",
+      "kind": "event",
+      "back_page": 1,
+      "pages": [
+        "event_001",
+        "event_002",
+        "event_003",
+        "event_004",
+        "event_005",
+        "event_006",
+        "event_007",
+        "event_008",
+        "event_009",
+        "event_008",
+        "event_010",
+        "event_011",
+        "event_012",
+        "event_013",
+        "event_014",
+        "event_015",
+        "event_016",
+        "event_017",
+        "event_018",
+        "event_019",
+        "event_020",
+        "event_021",
+        "event_022",
+        "event_023",
+        "event_024",
+        "event_025",
+        "event_026",
+        "event_027",
+        "event_028",
+        "event_029",
+        "event_030",
+        "event_031",
+        "event_032",
+        "event_033",
+        "event_034",
+        "event_035",
+        "event_036",
+        "event_037",
+        "event_038",
+        "event_045",
+        "event_044",
+        "event_043",
+        "event_042",
+        "event_041",
+        "event_040",
+        "event_039"
+      ]
+    },
+    {
+      "file": "技術卡_攻擊_70x120mm.pdf",
+      "sha256": "89136949c3b667f0dc0ec386e867c9b4e0376f43999db8c7f82be2511eeac91e",
+      "kind": "attack",
+      "back_page": 1,
+      "pages": [
+        "attack_002",
+        "attack_001",
+        "attack_012",
+        "attack_011",
+        "attack_010",
+        "attack_009",
+        "attack_008",
+        "attack_007",
+        "attack_006",
+        "attack_005",
+        "attack_004",
+        "attack_003"
+      ]
+    },
+    {
+      "file": "技術卡_防守_70x120mm.pdf",
+      "sha256": "81f2ceaea92911f43e62bb7323d36fda22c9a05eba2843e025a191fe1708b773",
+      "kind": "defense",
+      "back_page": 1,
+      "pages": [
+        "defense_012",
+        "defense_011",
+        "defense_010",
+        "defense_009",
+        "defense_008",
+        "defense_007",
+        "defense_006",
+        "defense_005",
+        "defense_004",
+        "defense_003",
+        "defense_003",
+        "defense_002",
+        "defense_001"
+      ]
+    },
+    {
+      "file": "特殊卡_70x120mm.pdf",
+      "sha256": "afb283a5a093b026f565ba5509f79204eb7a7af3a3cb819025326227eab290e4",
+      "kind": "special",
+      "back_page": 1,
+      "pages": [
+        "special_015",
+        "special_014",
+        "special_013",
+        "special_012",
+        "special_011",
+        "special_010",
+        "special_009",
+        "special_008",
+        "special_007",
+        "special_006",
+        "special_005",
+        "special_004",
+        "special_003",
+        "special_002",
+        "special_001"
+      ]
+    },
+    {
+      "file": "萬能卡_70x120mm.pdf",
+      "sha256": "fa457fca513956c1c5eb8fa917042545ed3adc97dfae8d8d99f07871c263b109",
+      "kind": "root",
+      "back_page": 1,
+      "pages": [
+        "root_001"
+      ]
+    },
+    {
+      "file": "角色卡_70x120mm.pdf",
+      "sha256": "27e0b9abba55eb8f23e6bcaad53546491d6f353588ca676db68ce773e643a600",
+      "kind": "role",
+      "back_page": 1,
+      "pages": [
+        "role_chief",
+        "role_insider",
+        "role_engineer"
+      ],
+      "labels": {
+        "role_chief": "資安長",
+        "role_insider": "內鬼",
+        "role_engineer": "藍隊工程師"
+      }
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "source": "資安事件介紹本.pdf",
+  "source_sha256": "f02aea43937de00aa9eff0b5ff03838e032576065912dce247474ea722f9ea6b",
+  "note": "依事件名稱逐頁對照；保留來源原文。",
+  "events": {
+    "event_001": {
+      "page": 1,
+      "card_title": "Uber 內部系統遭入侵事件（2022）",
+      "texture": "res://assets/event_booklet/page-01.jpg",
+      "description": "攻撃者先取得一名外部承包商的帳號與密碼，再透過不斷發送登入驗證通知。使用者通過多因素驗證，成功登入後，攻撃者進一步存取Uber的內部系統，並取得更多帳號與系統權限。"
+    },
+    "event_002": {
+      "page": 2,
+      "card_title": "Stuxnet 離心機破壞與針對性攻擊事件（2010）",
+      "texture": "res://assets/event_booklet/page-02.jpg",
+      "description": "Stuxnet惡意程式被發現。攻擊者利用惡意程式入侵工業控制系統，並特別鎖定伊朗核設施中的離心機設備 。 成功進入系統後 ，Stuxnet 會修改控制指令 ， 使離心機運轉異常，進而造成設備故障或損壞。"
+    },
+    "event_003": {
+      "page": 3,
+      "card_title": "Equifax 大規模機敏資料外洩事件（2017）",
+      "texture": "res://assets/event_booklet/page-03.jpg",
+      "description": "攻擊者利用網站系統中的已知漏洞進入內部系統，並在一段時間內持續存取資料。最後導致大量使用者的姓名、出生日期、地址、社會安全號碼等個人資訊遭到外洩。"
+    },
+    "event_004": {
+      "page": 4,
+      "card_title": "Log4Shell 零日漏洞廣泛攻擊事件（2021）",
+      "texture": "res://assets/event_booklet/page-04.jpg",
+      "description": "Log4j是許多網站與企業用來記錄系統運作資訊的工具，但其中存在名為Log4Shell的安全漏洞。駭客可在傳送給網站的訊息中加入惡意內容，讓有漏洞的系統在記錄訊息時，下載並執行駭客的程式。漏洞曝光後出現大量攻擊，業者因此緊急更新軟體並修補漏洞。"
+    },
+    "event_005": {
+      "page": 5,
+      "card_title": "Dyn DNS 大規模 DDoS 攻擊事件（2016）",
+      "texture": "res://assets/event_booklet/page-05.jpg",
+      "description": "攻擊者利用大量遭惡意程式控制的物聯網裝置，同時向Dyn的伺服器發送大量請求，造成系統無法正常處理流量 。 事件期間 ，Twitter、Netflix、Spotify等多個知名網站與服務一度無法正常存取。"
+    },
+    "event_006": {
+      "page": 6,
+      "card_title": "LINE 帳號遭駭，影響台灣政軍人士案（2021）",
+      "texture": "res://assets/event_booklet/page-06.jpg",
+      "description": "台灣百餘名政府、政黨與軍方人士的LINE 帳號遭駭，部分聊天內容疑似外洩，部分帳號的訊息加密功能也被發現關閉。LINE 發現異常後通知可能受影響的用戶、加強保護措施並向警方報案，事件引發對公務資訊外洩與國家安全的疑慮。"
+    },
+    "event_007": {
+      "page": 7,
+      "card_title": "Mustang Panda 魚叉式釣魚（2022–2023）",
+      "texture": "res://assets/event_booklet/page-07.jpg",
+      "description": "Mustang Panda駭客組織持續對政府、外交與相關機構發動針對性攻擊。攻擊者會利用與時事或公務相關的內容製作假郵件與惡意附件，誘使特定目標開啟檔案。當受害者開啟後，惡意程式就可能被安裝，讓攻擊者進一步竊取資料或控制電腦。"
+    },
+    "event_008": {
+      "page": 8,
+      "card_title": "NotPetya 毀滅性勒索與資料抹除攻擊（2017）",
+      "texture": "res://assets/event_booklet/page-08.jpg",
+      "description": "攻擊者先透過遭入侵的軟體更新機制散播惡意程式，之後再利用系統漏洞與帳號憑證在企業內部網路中持續擴散。受感染的電腦會無法正常啟動，檔案與系統資料也可能遭到破壞，導致多家企業的營運中斷。"
+    },
+    "event_009": {
+      "page": 9,
+      "card_title": "微軟 Exchange Server 零日漏洞攻擊（2021）",
+      "texture": "res://assets/event_booklet/page-09.jpg",
+      "description": "多台使用Microsoft Exchange Server 的企業與政府郵件伺服器遭到攻擊。攻擊者利用尚未修補的零日漏洞進入系統，並在伺服器中植入惡意程式，讓自己可以持續存取郵件、竊取資料。"
+    },
+    "event_010": {
+      "page": 10,
+      "card_title": "HTTP/2 Rapid Reset DDoS 攻擊事件（2023）",
+      "texture": "res://assets/event_booklet/page-10.jpg",
+      "description": "攻擊者利用 HTTP/2 通訊協定的 Rapid Reset弱點 ， 對多個網站與雲端服務發動大規模DDoS攻擊。可以在短時間內快速建立並取消大量連線請求，讓伺服器持續消耗資源，造成正常使用者無法順利存取服務。"
+    },
+    "event_011": {
+      "page": 11,
+      "card_title": "裴洛西訪台期間 DDoS 與看板竄改（2022）",
+      "texture": "res://assets/event_booklet/page-11.jpg",
+      "description": "裴洛西訪台期間，台灣多個政府網站與公共電子看板遭到網路攻擊。攻擊者利用大量流量對政府網站發動DDoS攻擊，使部分網站短暫無法正常使用；同時，部分超商、車站與公共場所的電子看板也遭到入侵並被竄改內容。"
+    },
+    "event_012": {
+      "page": 12,
+      "card_title": "烏克蘭 Viasat 衛星網路癱瘓事件（2022）",
+      "texture": "res://assets/event_booklet/page-12.jpg",
+      "description": "俄烏戰爭爆發初期，Viasat的KA-SAT衛星網路遭到網路攻擊。攻擊者入侵衛星通訊系統後，使大量衛星數據機失去連線能力，導致烏克蘭以及歐洲部分地區的網路服務中斷，也影響到部分政府 、 企業與基礎設施的通訊。"
+    },
+    "event_013": {
+      "page": 13,
+      "card_title": "TRITON/TRISIS 工業控制系統攻擊事件（2017）",
+      "texture": "res://assets/event_booklet/page-13.jpg",
+      "description": "一座中東能源設施的工業控制系統遭到TRITON（又稱 TRISIS）惡意程式攻擊。攻擊者取得內部系統的存取權限後，進一步進入工業控制網路，並將惡意程式植入安全控制設備。TRITON能修改控制器中的程式與安全功能，最終造成工廠系統異常並停機數日。"
+    },
+    "event_014": {
+      "page": 14,
+      "card_title": "Colonial Pipeline 輸油管線勒索軟體事件（2021）",
+      "texture": "res://assets/event_booklet/page-14.jpg",
+      "description": "攻擊者入侵公司內部 IT 系統並加密部分資料，迫使公司暫停部分營運，由於ColonialPipeline 是美國東岸重要的燃油運輸管線 ，事件一度造成燃油供應緊張與民眾搶購。"
+    },
+    "event_015": {
+      "page": 15,
+      "card_title": "MOVEit Transfer 大規模資料外洩事件（2023）",
+      "texture": "res://assets/event_booklet/page-15.jpg",
+      "description": "攻擊者利用系統中的零日漏洞進入伺服器，並植入惡意Web Shell，進一步存取與竊取大量檔案。事件影響多家企業、政府機構與其他組織，造成大量個人與企業資料外洩。"
+    },
+    "event_016": {
+      "page": 16,
+      "card_title": "Reddit 員工遭釣魚攻擊（2023）",
+      "texture": "res://assets/event_booklet/page-16.jpg",
+      "description": "攻擊者建立假的公司登入頁面，誘使員工輸入帳號密碼與驗證資訊。取得登入憑證後，攻擊者成功進入Reddit 部分內部系統，並存取內部文件、程式碼與員工聯絡資訊。"
+    },
+    "event_017": {
+      "page": 17,
+      "card_title": "SEC 官方 X 帳號遭 SIM Swap 攻擊（2024）",
+      "texture": "res://assets/event_booklet/page-17.jpg",
+      "description": "攻擊者透過SIM Swap取得與帳號綁定的手機號碼控制權 ， 接著重設密碼並登入SEC 的 X 帳號 ， 發布假的比特幣 ETF 核准消息，一度造成市場價格明顯波動。"
+    },
+    "event_018": {
+      "page": 18,
+      "card_title": "Caesars Entertainment 社交工程資料外洩（2023）",
+      "texture": "res://assets/event_booklet/page-18.jpg",
+      "description": "美國娛樂與賭場公司Caesars Entertainment遭到社交工程攻擊。攻擊者針對公司的外包IT支援廠商下手，成功進入Caesars的內部系統，並取得部分會員資料庫，其中包含駕照號碼與社會安全號碼等敏感資訊。"
+    },
+    "event_019": {
+      "page": 19,
+      "card_title": "Flax Typhoon 寄生離地滲透（2021–2023）",
+      "texture": "res://assets/event_booklet/page-19.jpg",
+      "description": "Flax Typhoon 持續針對台灣多個政府 、 教育、資訊科技與關鍵基礎設施組織進行網路滲透。攻擊者先利用公開伺服器的已知漏洞進入系統，再大量使用 Windows內建工具、合法VPN軟體與有效帳號，在不安裝太多惡意程式的情況下長期潛伏於內部網路中。"
+    },
+    "event_020": {
+      "page": 20,
+      "card_title": "Okta 客服系統遭未授權存取（2023）",
+      "texture": "res://assets/event_booklet/page-20.jpg",
+      "description": "Okta的客服系統遭到未授權存取。攻擊者取得客服系統的帳號憑證後，進入系統並查看部分客戶上傳的支援文件，其中部分檔案含有可用來冒用登入身分的Session Token，進一步影響部分客戶帳號。"
+    },
+    "event_021": {
+      "page": 21,
+      "card_title": "Slack GitHub 程式碼儲存庫遭存取（2022）",
+      "texture": "res://assets/event_booklet/page-21.jpg",
+      "description": "Slack 的第三方廠商遭入侵，部分員工用來存取程式碼的權杖被竊取。攻擊者下載Slack存放於GitHub的部分私人程式碼。Slack發現後立即停用遭竊權杖並更換相關憑證，同時表示，被下載的內容不含客戶資料及主要程式碼，服務運作也未受影響。"
+    },
+    "event_022": {
+      "page": 22,
+      "card_title": "Microsoft 服務遭 Layer 7 DDoS 攻擊（2023）",
+      "texture": "res://assets/event_booklet/page-22.jpg",
+      "description": "攻擊者利用大量雲端主機、代理伺服器與殭屍網路 ， 同時向 Microsoft 服務發送大量HTTP/HTTPS請求，使伺服器需要持續處理大量連線與運算，造成部分服務短暫無法正常使用。"
+    },
+    "event_023": {
+      "page": 23,
+      "card_title": "義大利外交部與機場網站遭 DDoS 攻擊（2024）",
+      "texture": "res://assets/event_booklet/page-23.jpg",
+      "description": "受影響目標包括義大利外交部網站，以及米蘭的Malpensa與Linate機場網站。攻擊者透過大量連線請求塞滿網站資源，使部分網站一度無法正常開啟，民眾也無法順利查詢航班資訊。"
+    },
+    "event_024": {
+      "page": 24,
+      "card_title": "賽普勒斯政府入口網站遭 DDoS 攻擊（2024）",
+      "texture": "res://assets/event_booklet/page-24.jpg",
+      "description": "攻擊者利用大量網路流量與連線請求，試圖讓政府網站無法正常提供服務。攻擊期間，政府主要入口網站曾短暫受到影響約數分鐘，但其他政府網站與線上服務並未受到明顯影響。"
+    },
+    "event_025": {
+      "page": 25,
+      "card_title": "BlackTech 供應鏈與路由器攻擊（2023）",
+      "texture": "res://assets/event_booklet/page-25.jpg",
+      "description": "美國與日本資安機構公開揭露 BlackTech 的長期網路攻擊活動，攻擊者會先入侵企業海外分公司或較弱的網路環境，再利用被控制的路由器作為跳板，進一步進入企業總部或其他內部網路。"
+    },
+    "event_026": {
+      "page": 26,
+      "card_title": "Flame 間諜惡意程式事件（2010）",
+      "texture": "res://assets/event_booklet/page-26.jpg",
+      "description": "攻擊者利用 Microsoft 憑證機制的弱點 ， 把Flame偽裝成可信任的Windows更新，在同一網路中的電腦間散播，感染後Flame會偷取文件，甚至透過麥克風竊聽，再將資料傳給攻擊者，造成敏感資訊外洩。Microsoft隨後撤銷相關憑證並發布安全更新，阻擋這種冒充更新的攻擊。"
+    },
+    "event_027": {
+      "page": 27,
+      "card_title": "WD My Book Live NAS 遭遠端清除資料（2021）",
+      "texture": "res://assets/event_booklet/page-27.jpg",
+      "description": "攻擊者利用 WD My Book Live 的遠端程式執行漏洞，以及不需要身分驗證的恢復原廠設定功能，從網路遠端控制NAS，並執行恢復原廠設定指令。結果導致大量使用者的NAS被遠端清除，儲存其中的照片、文件與其他資料也一併消失。"
+    },
+    "event_028": {
+      "page": 28,
+      "card_title": "Amazon 員工聯絡資料外洩（2024）",
+      "texture": "res://assets/event_booklet/page-28.jpg",
+      "description": "攻擊者利用Amazon第三方服務供應商所使用的MOVEit Transfer漏洞，取得供應商系統中的 Amazon 員工資料 。 外洩資料包含員工姓名、公司電子郵件、電話分機與辦公地點等聯絡資訊，造成大量員工資料外洩。"
+    },
+    "event_029": {
+      "page": 29,
+      "card_title": "IMF Email 帳號遭入侵（2024）",
+      "texture": "res://assets/event_booklet/page-29.jpg",
+      "description": "攻擊者先取得IMF部分員工的電子郵件帳號存取權限，再登入這些帳號，查看帳號中的電子郵件與相關資訊。最終共有11個電子郵件帳號遭到入侵，造成帳號內資訊可能被未授權存取。"
+    },
+    "event_030": {
+      "page": 30,
+      "card_title": "Booking.com 客戶資料遭未授權存取（2026）",
+      "texture": "res://assets/event_booklet/page-30.jpg",
+      "description": "攻擊者透過第三方相關系統取得未授權的存取權限，進一步查看部分旅客的訂房資料。Booking.com 發現異常後限制相關存取權限，並採取措施保護受影響的客戶資料。"
+    },
+    "event_031": {
+      "page": 31,
+      "card_title": "Burger King 官方 Twitter 帳號遭駭（2013）",
+      "texture": "res://assets/event_booklet/page-31.jpg",
+      "description": "攻擊者取得 Burger King 官方 Twitter 帳號的控制權後，修改帳號名稱、頭像與外觀，使帳號看起來像是競爭對手McDonald's的官方帳號 。 接著發布 「 Burger King 已被McDonald's 收購」等假消息，造成官方帳號遭到濫用。"
+    },
+    "event_032": {
+      "page": 32,
+      "card_title": "British Army Twitter／YouTube 帳號遭入侵（2022）",
+      "texture": "res://assets/event_booklet/page-32.jpg",
+      "description": "攻擊者取得 British Army 官方 Twitter 與YouTube帳號的控制權後，修改帳號名稱與外觀，並發布NFT、加密貨幣等詐騙內容。攻擊者利用官方帳號的可信度吸引使用者點擊與參與，造成官方社群帳號遭到濫用。"
+    },
+    "event_033": {
+      "page": 33,
+      "card_title": "Elmo 官方 X 帳號遭駭（2025）",
+      "texture": "res://assets/event_booklet/page-33.jpg",
+      "description": "攻擊者取得Elmo官方 X 帳號的控制權後，修改帳號內容並發布大量與原本帳號無關的訊息，包括仇恨性與煽動性言論。導致大量追蹤者看到未經授權發布的不當內容。"
+    },
+    "event_034": {
+      "page": 34,
+      "card_title": "DOGE.gov 網站內容被外部修改（2025）",
+      "texture": "res://assets/event_booklet/page-34.jpg",
+      "description": "攻擊者取得 DOGE.gov 網站的未授權存取權限後，修改網站原有內容，將攻擊者自行製作的訊息放到官方網站上。導致訪客進入網站時看到遭竄改的內容，影響官方網站的可信度。"
+    },
+    "event_035": {
+      "page": 35,
+      "card_title": "The Sun／Sunday Times 網站遭竄改（2014）",
+      "texture": "res://assets/event_booklet/page-35.jpg",
+      "description": "攻擊者取得 The Sun 與 The SundayTimes 網站相關系統的控制權後，將原本的新聞內容替換成攻擊者留下的政治訊息。導致讀者暫時無法正常瀏覽新聞內容，網站服務也受到影響。"
+    },
+    "event_036": {
+      "page": 36,
+      "card_title": "Seiko USA 網站遭竄改（2026）",
+      "texture": "res://assets/event_booklet/page-36.jpg",
+      "notice": "年份待核對：事件卡標示 2026，介紹本標示 2010。",
+      "description": "攻擊者取得 Seiko USA 網站的控制權後 ， 將網站部分頁面替換成「HACKED」等攻擊訊息，並留下勒索內容。攻擊者同時聲稱已取得客戶資料，並威脅公開相關資訊，使網站內容與資料安全受到影響。"
+    },
+    "event_037": {
+      "page": 37,
+      "card_title": "Charles Schwab 官網與 App 遭 DDoS（2013）",
+      "texture": "res://assets/event_booklet/page-37.jpg",
+      "description": "攻擊者向 Charles Schwab 的網站與App 大量發送連線請求，短時間內產生遠超過系統正常負載的流量，使伺服器資源被大量占用。正常使用者因此難以登入或使用相關服務，導致部分線上服務暫時無法正常運作。"
+    },
+    "event_038": {
+      "page": 38,
+      "card_title": "Operation Muscular 資料攔截事件（2012）",
+      "texture": "res://assets/event_booklet/page-38.jpg",
+      "description": "美國與英國情報單位透過 OperationMUSCULAR，取得 Google 與 Yahoo 資料中心之間的網路傳輸資料。攻擊者在資料中心之間的網路連線上進行攔截，大量複製並取得使用者資料，造成跨網路傳輸的資訊遭未授權存取與外洩。"
+    },
+    "event_039": {
+      "page": 39,
+      "card_title": "歐洲議會網站遭 DDoS 攻擊（2022）",
+      "texture": "res://assets/event_booklet/page-39.jpg",
+      "description": "攻擊者向歐洲議會的官方網站發動大量連線請求，短時間內產生大量網路流量，使網站伺服器的資源被快速消耗。大量正常使用者因此無法順利連線，導致歐洲議會網站暫時無法正常提供服務。"
+    },
+    "event_040": {
+      "page": 40,
+      "card_title": "PewDiePie 印表機事件（2018）",
+      "texture": "res://assets/event_booklet/page-40.jpg",
+      "description": "攻擊者利用部分印表機缺乏適當存取控制的問題，透過網路找到可被遠端控制的印表機，並向印表機發送列印指令。大量印表機因此自動列印支持PewDiePie 的訊息，顯示出未授權裝置可被遠端控制的安全風險。"
+    },
+    "event_041": {
+      "page": 41,
+      "card_title": "Saudi Aramco／Shamoon 破壞性惡意程式事件（2012）",
+      "texture": "res://assets/event_booklet/page-41.jpg",
+      "description": "攻擊者先在 Saudi Aramco 的內部網路中植入 Shamoon 惡意程式 ，再利用內部網路進一步將惡意程式散播至大量電腦。Shamoon 最後覆寫受感染電腦的資料，導致約 3 萬台電腦無法正常運作 ， 使 SaudiAramco 的內部作業受到嚴重影響。"
+    },
+    "event_042": {
+      "page": 42,
+      "card_title": "Ring 家用攝影機帳號遭入侵事件（2019）",
+      "texture": "res://assets/event_booklet/page-42.jpg",
+      "description": "攻擊者利用使用者在其他網站重複使用的帳號與密碼，透過自動化方式嘗試登入 Ring 帳號。部分帳號成功遭到入侵後，攻擊者便能遠端查看家用攝影機畫面，甚至透過攝影機與屋內的人交談，造成嚴重的隱私與安全問題。"
+    },
+    "event_043": {
+      "page": 43,
+      "card_title": "Cartier 有限客戶資料遭未授權存取（2025）",
+      "texture": "res://assets/event_booklet/page-43.jpg",
+      "description": "攻擊者取得 Cartier 相關系統的未授權存取權限後，進一步存取部分客戶資料。遭存取的資訊可能包含客戶的聯絡與帳戶相關資料，造成客戶個人資訊面臨外洩風險。"
+    },
+    "event_044": {
+      "page": 44,
+      "card_title": "Aura 語音釣魚資料事件（2026）",
+      "texture": "res://assets/event_booklet/page-44.jpg",
+      "description": "攻擊者利用語音通話冒充可信任的人員或服務，誘騙使用者提供帳號驗證資訊或其他敏感資料。取得相關資訊後，攻擊者便能進一步嘗試登入使用者帳號，造成帳號遭劫持與個人資料外洩的風險。"
+    },
+    "event_045": {
+      "page": 45,
+      "card_title": "Loblaw 有限客戶資料外洩（2026）",
+      "texture": "res://assets/event_booklet/page-45.jpg",
+      "description": "攻擊者取得 Loblaw 系統中未經授權的存取權限後 ， 進一步存取並取得部分客戶資料 。 由於資料未受到適當的權限限制 ， 攻擊者得以取得原本不應存取的資訊，最終造成客戶資料外洩。"
+    }
+  }
+}

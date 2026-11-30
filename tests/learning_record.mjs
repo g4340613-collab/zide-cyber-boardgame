@@ -1,0 +1,26 @@
+import {PGlite} from '@electric-sql/pglite';
+import {readFile,writeFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const db=new PGlite(), results=[];
+await db.exec(`create role anon;create role authenticated;create schema auth;create table auth.users(id uuid primary key);create function auth.uid() returns uuid language sql stable as $$select nullif(current_setting('request.jwt.claim.sub',true),'')::uuid$$;grant usage on schema auth to authenticated;grant execute on function auth.uid() to authenticated;`);
+for(const file of ['202610060001_prototype.sql','202611120001_learning_review.sql'])await db.exec(await readFile(new URL('../supabase/migrations/'+file,import.meta.url),'utf8'));
+const ids=['11111111-1111-4111-8111-111111111111','22222222-2222-4222-8222-222222222222'];for(const id of ids)await db.query('insert into auth.users values($1)',[id]);
+const run=(uid,sql,args=[])=>db.transaction(async tx=>{await tx.exec('set local role authenticated');await tx.query("select set_config('request.jwt.claim.sub',$1,true)",[uid]);return tx.query(sql,args);});
+const cover={required:['defense_001','defense_001'],missing:['defense_001'],substituted:[]};
+const r={round:1,event:'event_004',reason:'infected',defense:cover};
+const p=['aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa','game1',5,0,'char_01','engineer',60,['event_004'],5,JSON.stringify([r])];
+const sql='select public.save_learning_record($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) as id';
+async function test(name,fn){await fn();results.push(name);}
+await test('first settled round saves and retry is idempotent',async()=>{const a=await run(ids[0],sql,p),b=await run(ids[0],sql,p);assert.equal(a.rows[0].id,b.rows[0].id);});
+await test('later rounds append to same match',async()=>{const q=[...p];q[6]=120;q[9]=JSON.stringify([r,{...r,round:2,event:'event_005'}]);await run(ids[0],sql,q);const h=await run(ids[0],'select public.my_history() as h');assert.equal(h.rows[0].h.total,1);assert.equal(h.rows[0].h.items[0].rounds.length,3);});
+await test('stale retry cannot remove later rounds',async()=>{await run(ids[0],sql,p);const h=await run(ids[0],'select public.my_history() as h');assert.equal(h.rows[0].h.items[0].rounds.length,3);assert.equal(h.rows[0].h.items[0].duration_seconds,120);});
+await test('settled round cannot be overwritten',async()=>{const q=[...p];q[9]=JSON.stringify([{...r,event:'event_006'}]);await assert.rejects(run(ids[0],sql,q));});
+await test('other player cannot read any prior match',async()=>{const h=await run(ids[1],'select public.my_history() as h');assert.equal(h.rows[0].h.total,0);assert.equal((await run(ids[1],'select * from public.match_rounds')).rows.length,0);});
+await test('same request UUID on another account stays isolated',async()=>{await run(ids[1],sql,p);assert.equal((await run(ids[1],'select public.my_history() as h')).rows[0].h.total,1);});
+await test('anonymous access rejected',async()=>{await assert.rejects(run('',sql,p));});
+await test('mode and seat immutable',async()=>{const q=[...p];q[3]=1;await assert.rejects(run(ids[0],sql,q));});
+for(const [name,rounds] of [['non sequential',[{...r,round:3}]],['unknown event',[{...r,event:'event_999'}]],['unknown technique',[{...r,defense:{...cover,required:['<script>']}}]],['oversized',Array.from({length:201},(_,i)=>({...r,round:i+1}))]])await test(name+' rejected',async()=>{const q=[...p];q[9]=JSON.stringify(rounds);await assert.rejects(run(ids[0],sql,q));});
+await test('private fields and fabricated verified scores discarded',async()=>{const q=[...p];q[0]='bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb';q[9]=JSON.stringify([{...r,hands:['secret'],winner:'security',scores:{security:999},verification_status:'verified'}]);await run(ids[0],sql,q);const h=(await run(ids[0],'select public.my_history() as h')).rows[0].h;const round=h.items.find(i=>i.rounds.some(x=>x.round_index===1)).rounds.find(x=>x.round_index===1);assert.equal(round.public_summary.hands,undefined);assert.equal(round.public_summary.scores,undefined);const stats=(await run(ids[0],'select public.my_verified_statistics() as s')).rows[0].s;assert.equal(stats.completed,0);});
+await test('game 2 first and response requirements stored',async()=>{const q=[...p];q[0]='cccccccc-cccc-4ccc-8ccc-cccccccccccc';q[1]='game2';q[2]=4;q[5]='hacker';q[7]=['event_001','event_002','event_003','event_004'];q[9]=JSON.stringify([{round:1,event:'event_001',reason:'response_complete',first_team:'hacker',first:{required:['attack_001'],missing:[],substituted:[]},response:{required:['defense_001'],missing:[],substituted:[]}}]);await run(ids[0],sql,q);const h=(await run(ids[0],"select public.my_history('game2') as h")).rows[0].h;assert.equal(h.items[0].rounds[1].public_summary.response.required[0],'defense_001');});
+await test('migration can reapply without losing rows',async()=>{await db.exec(await readFile(new URL('../supabase/migrations/202611120001_learning_review.sql',import.meta.url),'utf8'));assert.equal((await run(ids[0],'select public.my_history() as h')).rows[0].h.total,3);});
+await writeFile(new URL('../qa/learning_results.json',import.meta.url),JSON.stringify({environment:'Isolated PGlite PostgreSQL, not live Supabase',passed:results},null,2));console.log(results.length+' learning checks passed');await db.close();

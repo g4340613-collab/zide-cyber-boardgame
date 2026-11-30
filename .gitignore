@@ -1,0 +1,14 @@
+.godot/
+build/
+node_modules/
+web/config.js
+.env
+.env.*
+!.env.example
+*.tmp
+.DS_Store
+.playwright-cli/
+output/
+qa/
+tmp/
+source_archive/

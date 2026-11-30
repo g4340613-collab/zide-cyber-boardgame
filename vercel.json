@@ -1,0 +1,8 @@
+{
+  "framework": null,
+  "buildCommand": "node -e \"require('node:fs').accessSync('public/index.pck')\"",
+  "outputDirectory": "public",
+  "regions": ["bom1"],
+  "functions": {"api/rooms.mjs": {"includeFiles": "{server/supabase-root.crt,data/*.json}"}},
+  "rewrites": [{"source": "/chat-api/:route*", "destination": "/api/rooms?route=:route*"}]
+}

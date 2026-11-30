@@ -1,0 +1,63 @@
+extends SceneTree
+var app: Node
+var count:=0
+var failures:=0
+func check(ok: bool, label: String) -> void:
+	count+=1
+	if not ok:failures+=1;push_error(label)
+func button_named(name_: String) -> Button:
+	for b in app.overlay.find_children("*","Button",true,false):
+		if b.text==name_:return b
+	return null
+func press(name_: String) -> void:
+	var b:=button_named(name_)
+	if b==null:push_error("Missing button: "+name_);failures+=1;return
+	b.pressed.emit();await process_frame;await process_frame
+func run() -> void:
+	app=load("res://scenes/main.tscn").instantiate();root.add_child(app);await process_frame
+	var before:=JSON.stringify([app.session.mode,app.session.round_number,app.session.players,app.session.scores,app.session.regions])
+	app.tutorial.start();await process_frame
+	await press("遊戲 1 · 防守練習")
+	check(app.tutorial.step=="event","game1 event stage")
+	var cards=app.overlay.find_children("*","TextureButton",true,false);check(cards.size()==1,"game1 event card");cards[0].pressed.emit();await process_frame
+	check(app.tutorial.step=="story","event explanation step")
+	await press("了解，開始選牌")
+	var rule: Dictionary=app.catalog.card_rule(app.tutorial.event_id)
+	var wrong: String=""
+	for candidate in app.catalog.pools.defense:
+		if candidate not in rule.defense:wrong=candidate;break
+	await press(app.catalog.method_label(wrong));await press("出牌並判定")
+	check(app.tutorial.step=="result" and not app.tutorial.last_result.complete,"incorrect defense fails")
+	await press("再練一次")
+	cards=app.overlay.find_children("*","TextureButton",true,false);cards[0].pressed.emit();await process_frame
+	await press("了解，開始選牌");await press(app.catalog.method_label(rule.defense[0]));await press("出牌並判定")
+	check(app.tutorial.last_result.complete,"correct defense succeeds")
+	app.tutorial.start();await process_frame;await press("遊戲 2 · 攻防練習")
+	cards=app.overlay.find_children("*","TextureButton",true,false);check(cards.size()==4,"four event choices");cards[0].pressed.emit();await process_frame
+	await press("了解，開始選牌");rule=app.catalog.card_rule(app.tutorial.event_id)
+	await press(app.catalog.method_label(rule.attack[0]));await press("出牌並判定")
+	check(app.tutorial.step=="defense" and app.tutorial.attack_result.complete,"attack success enters response")
+	await press(app.catalog.method_label(rule.defense[0]));await press("出牌並判定")
+	check(app.tutorial.step=="result" and app.tutorial.last_result.complete,"defense response succeeds")
+	app.tutorial.start();await process_frame;await press("遊戲 2 · 攻防練習")
+	cards=app.overlay.find_children("*","TextureButton",true,false);cards[0].pressed.emit();await process_frame
+	await press("了解，開始選牌");rule=app.catalog.card_rule(app.tutorial.event_id)
+	wrong=""
+	for candidate in app.catalog.pools.attack:
+		if candidate not in rule.attack:wrong=candidate;break
+	await press(app.catalog.method_label(wrong));await press("出牌並判定")
+	check(app.tutorial.step=="result" and not app.tutorial.attack_result.complete,"attack shortage ends with opponent success")
+	await press("再練一次");cards=app.overlay.find_children("*","TextureButton",true,false);cards[0].pressed.emit();await process_frame
+	await press("了解，開始選牌");await press(app.catalog.method_label(rule.attack[0]));await press("出牌並判定")
+	wrong=""
+	for candidate in app.catalog.pools.defense:
+		if candidate not in rule.defense:wrong=candidate;break
+	await press(app.catalog.method_label(wrong));await press("出牌並判定")
+	check(app.tutorial.step=="result" and not app.tutorial.last_result.complete,"failed response ends with attacker success")
+	check(before==JSON.stringify([app.session.mode,app.session.round_number,app.session.players,app.session.scores,app.session.regions]),"tutorial leaves live game untouched")
+	app.entered=true;app.session.events=[{"asset":"event_018","uid":"test"}];app.show_event_reading(0)
+	check(is_instance_valid(app.event_reading) and app.overlay==null,"event reader is nonmodal")
+	check(app.event_reading.find_children("*","Label",true,false).any(func(x):return x.text.contains("Caesars") or x.text.contains("外包")),"event description shown")
+	print("INTERACTIVE_TUTORIAL_QA ",count," checks; failures=",failures)
+	app.queue_free();await process_frame;quit(1 if failures else 0)
+func _initialize() -> void:call_deferred("run")
